@@ -208,6 +208,23 @@ tickClock();
 setInterval(tickClock, 15000);
 $$("[data-year]").forEach((n) => (n.textContent = new Date().getFullYear()));
 
+const birthday = { year: 2005, month: 6, day: 7 };
+const todayParts = Object.fromEntries(
+  new Intl.DateTimeFormat("en", {
+    timeZone: SITE.timezone,
+    year: "numeric",
+    month: "numeric",
+    day: "numeric",
+  })
+    .formatToParts(new Date())
+    .filter(({ type }) => ["year", "month", "day"].includes(type))
+    .map(({ type, value }) => [type, Number(value)])
+);
+const birthdayPassed = todayParts.month > birthday.month
+  || (todayParts.month === birthday.month && todayParts.day >= birthday.day);
+const age = todayParts.year - birthday.year - Number(!birthdayPassed);
+$$("[data-age]").forEach((n) => (n.textContent = String(age)));
+
 /* ---------- Text helpers ---------- */
 
 function splitChars(el, cls = "ch") {
