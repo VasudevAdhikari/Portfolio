@@ -1,0 +1,41 @@
+{
+  "generatedAt": "2026-12-29T15:49:51.042Z",
+  "repos": [
+    {
+      "name": "ums",
+      "description": "The University Management System (UMS) is a web-based platform that enhances administrative, instructional, and student engagement processes. It serves Executives, Instructors, and Students by providing centralized control, efficient course management, and a user-friendly interface, while ensuring robust security and scalability for future growth.",
+      "url": "https://github.com/VasudevAdhikari/ums",
+      "language": "JavaScript",
+      "fork": false,
+      "pushedAt": "2026-01-01T08:06:29Z",
+      "topics": []
+    },
+    {
+      "name": "SarMyatNhar-TheSarPaySphere",
+      "description": "SarMyatNhar is a modern Android app that turns your device into a local digital library. Readers can browse books and earn coins, authors can upload and manage works, and admins oversee users and content. Built with Jetpack Compose, Room, and Coil, it\u2019s fully offline\u2014safe, fun, and engaging for book lovers and creators.",
+      "url": "https://github.com/VasudevAdhikari/SarMyatNhar-TheSarPaySphere",
+      "language": "Kotlin",
+      "fork": false,
+      "pushedAt": "2025-09-27T18:13:59Z",
+      "topics": []
+    },
+    {
+      "name": "panmyodaw",
+      "description": "Panmyodaw Yogurt is a web-based application for managing a yogurt business. The system includes customer, admin, and employee interfaces for order management, product listings, user management, and more.",
+      "url": "https://github.com/VasudevAdhikari/panmyodaw",
+      "language": "Java",
+      "fork": false,
+      "pushedAt": "2025-06-26T18:23:32Z",
+      "topics": []
+    },
+    {
+      "name": "depa-water-ordering",
+      "description": "Just a water ordering system for our semester.",
+      "url": "https://github.com/VasudevAdhikari/depa-water-ordering",
+      "language": "HTML",
+      "fork": false,
+      "pushedAt": "2025-06-04T17:58:10Z",
+      "topics": []
+    }
+  ]
+}

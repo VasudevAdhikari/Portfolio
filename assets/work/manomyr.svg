@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111621"/>
+      <stop offset="1" stop-color="#080A10"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(530 0 0 360 800 520)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5A83A6" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#5A83A6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="signal" x1="345" y1="500" x2="1255" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#59D6C1"/>
+      <stop offset=".5" stop-color="#94A6FF"/>
+      <stop offset="1" stop-color="#FF8576"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" rx="36" fill="url(#bg)"/>
+  <rect width="1600" height="1000" rx="36" fill="url(#glow)"/>
+  <g stroke="#FFFFFF" stroke-opacity=".07">
+    <path d="M0 200h1600M0 400h1600M0 600h1600M0 800h1600"/>
+    <path d="M320 0v1000M640 0v1000M960 0v1000M1280 0v1000"/>
+  </g>
+  <text x="96" y="130" fill="#AEB7C9" font-family="monospace" font-size="24" letter-spacing="7">MANOMYR · MULTIMODAL RESEARCH</text>
+  <text x="96" y="230" fill="#F5F7FB" font-family="Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="-4">Signals, brought together.</text>
+  <text x="96" y="286" fill="#A4ADBC" font-family="Arial,sans-serif" font-size="28">Text · speech · facial expression</text>
+  <g stroke="url(#signal)" stroke-width="4" stroke-linecap="round">
+    <path d="M425 530c30-140 55 140 86 0s57 100 87 0 54-85 84 0 60 130 90 0 57-125 86 0 58 110 88 0 61-90 91 0 58 94 87 0"/>
+  </g>
+  <path d="M455 530h690" stroke="#E8EDF7" stroke-opacity=".2" stroke-dasharray="4 14"/>
+  <g fill="#101722" stroke="#D8E0EE" stroke-opacity=".33" stroke-width="2">
+    <rect x="164" y="420" width="214" height="218" rx="22"/>
+    <rect x="1222" y="420" width="214" height="218" rx="22"/>
+  </g>
+  <g fill="#DCE5F2">
+    <circle cx="271" cy="493" r="29" fill="#59D6C1" fill-opacity=".72"/>
+    <path d="M218 565c10-35 33-52 53-52s43 17 53 52v19H218v-19Z" fill="#59D6C1" fill-opacity=".38"/>
+    <circle cx="1329" cy="493" r="29" fill="#FF8576" fill-opacity=".72"/>
+    <path d="M1276 565c10-35 33-52 53-52s43 17 53 52v19h-106v-19Z" fill="#FF8576" fill-opacity=".38"/>
+  </g>
+  <g fill="#BCC6D6" font-family="monospace" font-size="17" letter-spacing="2">
+    <text x="222" y="679">INPUT SIGNALS</text>
+    <text x="1265" y="679">MODEL OUTPUT</text>
+  </g>
+  <g fill="#F2F5FA">
+    <circle cx="597" cy="530" r="10"/><circle cx="694" cy="530" r="10"/><circle cx="791" cy="530" r="10"/>
+    <circle cx="888" cy="530" r="10"/><circle cx="985" cy="530" r="10"/>
+  </g>
+  <rect x="580" y="722" width="440" height="72" rx="36" fill="#111722" stroke="#FFFFFF" stroke-opacity=".14"/>
+  <text x="800" y="768" fill="#F0F3F8" font-family="monospace" font-size="19" letter-spacing="4" text-anchor="middle">MULTIMODAL ANALYSIS</text>
+</svg>

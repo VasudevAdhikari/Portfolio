@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="68" x2="1468" y2="884" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172522"/>
+      <stop offset="1" stop-color="#101316"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="260" y1="138" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#57D6B5" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#57D6B5" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" rx="36" fill="url(#bg)"/>
+  <circle cx="1270" cy="170" r="430" fill="url(#glow)"/>
+  <path d="M0 694C270 611 467 775 743 691c278-85 480-181 857-83v292H0V694Z" fill="#12191A"/>
+  <rect x="707" y="146" width="680" height="520" rx="24" fill="#111819" stroke="#64736E" stroke-opacity=".5" stroke-width="2"/>
+  <rect x="707" y="146" width="680" height="64" rx="24" fill="#202B2A"/>
+  <path d="M707 186h680" stroke="#354341" stroke-width="2"/>
+  <circle cx="746" cy="178" r="7" fill="#FF8A78"/>
+  <circle cx="772" cy="178" r="7" fill="#F0BE60"/>
+  <circle cx="798" cy="178" r="7" fill="#57D6B5"/>
+  <rect x="739" y="239" width="157" height="388" rx="12" fill="#1B2524"/>
+  <rect x="759" y="266" width="93" height="11" rx="5.5" fill="#A2B0AA"/>
+  <rect x="759" y="302" width="119" height="8" rx="4" fill="#65736E"/>
+  <rect x="759" y="333" width="105" height="8" rx="4" fill="#65736E"/>
+  <rect x="759" y="364" width="119" height="8" rx="4" fill="#65736E"/>
+  <rect x="759" y="408" width="116" height="46" rx="9" fill="#294339"/>
+  <rect x="775" y="426" width="68" height="9" rx="4.5" fill="#72E1BE"/>
+  <rect x="930" y="239" width="424" height="96" rx="12" fill="#202C2B"/>
+  <text x="957" y="279" fill="#E8F0EC" font-family="Arial,sans-serif" font-size="21" font-weight="700">University workspace</text>
+  <text x="957" y="307" fill="#9AA9A2" font-family="Arial,sans-serif" font-size="15">One place for courses and operations</text>
+  <rect x="930" y="359" width="198" height="133" rx="12" fill="#1C2827"/>
+  <rect x="1151" y="359" width="203" height="133" rx="12" fill="#1C2827"/>
+  <circle cx="966" cy="398" r="14" fill="#57D6B5" fill-opacity=".2"/>
+  <path d="M960 398h12m-6-6v12" stroke="#75E1C0" stroke-width="2" stroke-linecap="round"/>
+  <text x="950" y="444" fill="#DCE8E2" font-family="Arial,sans-serif" font-size="17" font-weight="700">Courses</text>
+  <text x="950" y="470" fill="#8F9D96" font-family="Arial,sans-serif" font-size="13">Create · enroll · review</text>
+  <circle cx="1188" cy="398" r="14" fill="#F0BE60" fill-opacity=".19"/>
+  <path d="M1181 400c4-7 10-7 14 0m-7-8v4" stroke="#F0BE60" stroke-width="2" stroke-linecap="round"/>
+  <text x="1172" y="444" fill="#DCE8E2" font-family="Arial,sans-serif" font-size="17" font-weight="700">People</text>
+  <text x="1172" y="470" fill="#8F9D96" font-family="Arial,sans-serif" font-size="13">Roles · access · teams</text>
+  <rect x="930" y="514" width="424" height="113" rx="12" fill="#1C2827"/>
+  <text x="954" y="550" fill="#DCE8E2" font-family="Arial,sans-serif" font-size="16" font-weight="700">A clear path through the work</text>
+  <path d="M956 583h350" stroke="#42514D" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="971" cy="583" r="8" fill="#57D6B5"/>
+  <circle cx="1088" cy="583" r="8" fill="#57D6B5"/>
+  <circle cx="1205" cy="583" r="8" fill="#F0BE60"/>
+  <circle cx="1315" cy="583" r="8" fill="#77857F"/>
+  <text x="112" y="280" fill="#57D6B5" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="5">EDUCATION PLATFORM</text>
+  <text x="108" y="375" fill="#F2F4EF" font-family="Arial,sans-serif" font-size="78" font-weight="700" letter-spacing="-3">UMS</text>
+  <text x="112" y="426" fill="#B8C2BD" font-family="Arial,sans-serif" font-size="25">University workflows, together.</text>
+  <rect x="112" y="485" width="174" height="44" rx="22" fill="#203B33" stroke="#57D6B5" stroke-opacity=".45"/>
+  <text x="136" y="513" fill="#8DE8CC" font-family="Arial,sans-serif" font-size="15" font-weight="700">COURSES</text>
+  <rect x="300" y="485" width="166" height="44" rx="22" fill="#292F27" stroke="#F0BE60" stroke-opacity=".45"/>
+  <text x="324" y="513" fill="#F0CC83" font-family="Arial,sans-serif" font-size="15" font-weight="700">OPERATIONS</text>
+  <text x="113" y="786" fill="#788780" font-family="Arial,sans-serif" font-size="15" letter-spacing="3">PLAN · COORDINATE · LEARN</text>
+</svg>
