@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="140" y1="40" x2="1470" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#29201D"/>
+      <stop offset="1" stop-color="#151416"/>
+    </linearGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFF1DD"/>
+      <stop offset="1" stop-color="#E9C9A6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" rx="36" fill="url(#bg)"/>
+  <circle cx="1285" cy="490" r="400" fill="#FFA078" fill-opacity=".06"/>
+  <circle cx="1320" cy="205" r="130" fill="#F4B892" fill-opacity=".07"/>
+  <path d="M0 740c266-102 420-42 684-92 295-57 568-121 916-27v279H0V740Z" fill="#191719"/>
+  <text x="118" y="240" fill="#FFA078" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="5">SMALL BUSINESS, CLEAR WORKFLOW</text>
+  <text x="114" y="337" fill="#FFF2E5" font-family="Arial,sans-serif" font-size="66" font-weight="700" letter-spacing="-2">Panmyodaw</text>
+  <text x="118" y="390" fill="#C5B6AA" font-family="Arial,sans-serif" font-size="24">A simple home for products and orders.</text>
+  <rect x="118" y="457" width="174" height="46" rx="23" fill="#3E2C27" stroke="#FFA078" stroke-opacity=".52"/>
+  <text x="144" y="487" fill="#FFC09F" font-family="Arial,sans-serif" font-size="15" font-weight="700">PRODUCTS</text>
+  <rect x="306" y="457" width="151" height="46" rx="23" fill="#302A27" stroke="#F0D8B8" stroke-opacity=".34"/>
+  <text x="330" y="487" fill="#E8D6C5" font-family="Arial,sans-serif" font-size="15" font-weight="700">ORDERS</text>
+  <text x="118" y="776" fill="#82756D" font-family="Arial,sans-serif" font-size="15" letter-spacing="3">CUSTOMER · EMPLOYEE · ADMIN</text>
+  <rect x="760" y="144" width="620" height="560" rx="28" fill="#201C1D" stroke="#5B4740" stroke-width="2"/>
+  <rect x="760" y="144" width="620" height="74" rx="28" fill="#302624"/>
+  <path d="M760 189h620" stroke="#51413B" stroke-width="2"/>
+  <circle cx="804" cy="181" r="8" fill="#FFA078"/>
+  <text x="830" y="188" fill="#F4E9DD" font-family="Arial,sans-serif" font-size="17" font-weight="700">PANMYODAW MARKET</text>
+  <rect x="1257" y="164" width="86" height="34" rx="17" fill="#47342E"/>
+  <text x="1279" y="186" fill="#FFC09F" font-family="Arial,sans-serif" font-size="13" font-weight="700">ORDERS 03</text>
+  <rect x="798" y="250" width="544" height="70" rx="14" fill="#2B2423"/>
+  <text x="824" y="280" fill="#EDE3D9" font-family="Arial,sans-serif" font-size="18" font-weight="700">Today at the shop</text>
+  <text x="824" y="302" fill="#A99A8F" font-family="Arial,sans-serif" font-size="13">Products and incoming orders, together.</text>
+  <rect x="798" y="345" width="258" height="220" rx="15" fill="#332A28"/>
+  <rect x="1080" y="345" width="262" height="220" rx="15" fill="#332A28"/>
+  <ellipse cx="928" cy="412" rx="67" ry="14" fill="#EBD8BB"/>
+  <path d="M871 412h114l-14 90c-2 12-11 20-23 20h-40c-12 0-21-8-23-20l-14-90Z" fill="url(#cream)"/>
+  <path d="M871 412h114" stroke="#C1A586" stroke-width="6"/>
+  <path d="M902 452c17-17 34-17 51 0m-45 18c13-12 26-12 39 0" stroke="#C0785E" stroke-width="5" stroke-linecap="round"/>
+  <text x="814" y="546" fill="#EDE3D9" font-family="Arial,sans-serif" font-size="14" font-weight="700">YOGURT · CLASSIC</text>
+  <circle cx="1124" cy="397" r="22" fill="#FFA078" fill-opacity=".17"/>
+  <path d="M1115 398h18m-9-9v18" stroke="#FFA078" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="1111" y="455" fill="#EDE3D9" font-family="Arial,sans-serif" font-size="28" font-weight="700">03</text>
+  <text x="1111" y="481" fill="#A99A8F" font-family="Arial,sans-serif" font-size="14">new orders</text>
+  <path d="M1113 513h180" stroke="#51413B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M1113 513h118" stroke="#FFA078" stroke-width="3" stroke-linecap="round"/>
+  <rect x="798" y="588" width="544" height="76" rx="14" fill="#2B2423"/>
+  <circle cx="828" cy="626" r="12" fill="#FFA078"/>
+  <text x="854" y="621" fill="#EDE3D9" font-family="Arial,sans-serif" font-size="15" font-weight="700">Order received</text>
+  <text x="854" y="643" fill="#A99A8F" font-family="Arial,sans-serif" font-size="13">A clear queue for the next step</text>
+  <path d="M1289 622h20m-8-8 8 8-8 8" stroke="#D7A78E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

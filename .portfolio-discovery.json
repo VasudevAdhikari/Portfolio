@@ -1,0 +1,199 @@
+{
+  "user": "VasudevAdhikari",
+  "generatedAt": "2026-12-29T15:49:51.042Z",
+  "repos": [
+    {
+      "name": "pic-whisperer",
+      "fork": false,
+      "description": "Billingual Bidirectional Vision Language Model",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-08-25T16:47:49Z",
+      "homepage": null,
+      "topics": [],
+      "url": "https://github.com/VasudevAdhikari/pic-whisperer"
+    },
+    {
+      "name": "Portfolio",
+      "fork": false,
+      "description": "Descriptive portfolio for Moe Thiha aka Vasudev Adhikari",
+      "language": "CSS",
+      "stars": 1,
+      "pushedAt": "2026-06-17T18:55:01Z",
+      "homepage": null,
+      "topics": [],
+      "url": "https://github.com/VasudevAdhikari/Portfolio",
+      "tagline": ", also known as",
+      "summary": "Hello! I'm **Moe Thiha**, also known as **Vasudev Adhikari**. I study Knowledge Engineering at the University of Computer Studies Yangon (UCSY) and I build AI systems, software platforms, and educational projects.",
+      "images": [],
+      "liveLinks": [
+        "https://www.youtube.com/@mmlogicgallery",
+        "https://youtu.be/yVaHA0G7YIs",
+        "https://t.me/moethihaAdk"
+      ]
+    },
+    {
+      "name": "manomyr",
+      "fork": false,
+      "description": "Web Based Multimodal Depression Detection System, using Machine Learning, Deep Learning, NLP, CV for the model and FastAPI and Postgres for backend",
+      "language": null,
+      "stars": 0,
+      "pushedAt": "2026-04-03T06:52:26Z",
+      "homepage": null,
+      "topics": [],
+      "url": "https://github.com/VasudevAdhikari/manomyr"
+    },
+    {
+      "name": "depression-detection",
+      "fork": false,
+      "description": "This repository implements an LSTM-based depression severity prediction model using the DAIC-WOZ dataset. It processes multimodal interview features to estimate PHQ-8 scores via supervised regression, including preprocessing, sequence modeling, and evaluation with LogCosh and Huber metrics.",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "pushedAt": "2026-02-27T09:01:56Z",
+      "homepage": null,
+      "topics": [],
+      "url": "https://github.com/VasudevAdhikari/depression-detection"
+    },
+    {
+      "name": "reminder-system",
+      "fork": false,
+      "description": "FastAPI application for handling daily mood reminders with real-time WebSocket notifications. Features time-zone aware scheduling, PostgreSQL database with SQLModel ORM, and background worker processing.",
+      "language": "Python",
+      "stars": 1,
+      "pushedAt": "2026-01-07T15:58:02Z",
+      "homepage": null,
+      "topics": [],
+      "url": "https://github.com/VasudevAdhikari/reminder-system"
+    },
+    {
+      "name": "ums",
+      "fork": false,
+      "description": "The University Management System (UMS) is a web-based platform that enhances administrative, instructional, and student engagement processes. It serves Executives, Instructors, and Students by providing centralized control, efficient course management, and a user-friendly interface, while ensuring robust security and scalability for future growth.",
+      "language": "JavaScript",
+      "stars": 1,
+      "pushedAt": "2026-01-01T08:06:29Z",
+      "homepage": null,
+      "topics": [],
+      "url": "https://github.com/VasudevAdhikari/ums",
+      "tagline": "University Management System",
+      "summary": "The **University Management System** is a large-scale, modular Django project designed to streamline and digitize the academic, administrative, and communication processes of a university or college. It provides a robust, extensible, and secure platform for students, faculty, executives, and the public, supporting everything from course management and assessments to notifications, noticeboards, and internal messaging.",
+      "images": [],
+      "liveLinks": [
+        "https://t.me/moethihaAdk"
+      ]
+    },
+    {
+      "name": "video-call",
+      "fork": false,
+      "description": "A real-time video calling application built with FastAPI, WebSockets, WebRTC, HTML, CSS, and JavaScript. Supports peer-to-peer video/audio calls, text chat, screen sharing, and more.",
+      "language": "HTML",
+      "stars": 0,
+      "pushedAt": "2025-12-25T10:21:26Z",
+      "homepage": null,
+      "topics": [],
+      "url": "https://github.com/VasudevAdhikari/video-call",
+      "tagline": "Real-time Video/Audio Calls",
+      "summary": "A real-time video calling application built with FastAPI, WebSockets, WebRTC, HTML, CSS, and JavaScript. Supports peer-to-peer video/audio calls, text chat, screen sharing, and more.",
+      "images": [],
+      "liveLinks": [
+        "http://localhost:8000`",
+        "http://localhost:8000`."
+      ]
+    },
+    {
+      "name": "SarMyatNhar-TheSarPaySphere",
+      "fork": false,
+      "description": "SarMyatNhar is a modern Android app that turns your device into a local digital library. Readers can browse books and earn coins, authors can upload and manage works, and admins oversee users and content. Built with Jetpack Compose, Room, and Coil, it’s fully offline—safe, fun, and engaging for book lovers and creators.",
+      "language": "Kotlin",
+      "stars": 1,
+      "pushedAt": "2025-09-27T18:13:59Z",
+      "homepage": null,
+      "topics": [],
+      "url": "https://github.com/VasudevAdhikari/SarMyatNhar-TheSarPaySphere"
+    },
+    {
+      "name": "moegpt",
+      "fork": false,
+      "description": "Welcome to MoeGPT, an interactive AI chatbot web application built with Django and powered by Google's Gemini API. Designed for an engaging conversational experience, MoeGPT allows users to ask questions and receive rich, HTML-formatted answers while managing their chat history effortlessly.",
+      "language": "HTML",
+      "stars": 2,
+      "pushedAt": "2025-06-26T18:27:07Z",
+      "homepage": null,
+      "topics": [],
+      "url": "https://github.com/VasudevAdhikari/moegpt",
+      "tagline": "Modern Chatbot Interface:",
+      "summary": "Welcome to **MoeGPT** – an interactive, user-friendly AI chatbot web application powered by Google's Gemini API and built with Django! MoeGPT is designed to provide an engaging conversational experience, allowing users to ask questions, receive rich HTML-formatted answers, and manage their chat history with ease.",
+      "images": [],
+      "liveLinks": [
+        "http://127.0.0.1:8000/",
+        "https://www.djangoproject.com/",
+        "https://ai.google.dev/",
+        "https://getbootstrap.com/",
+        "https://fontawesome.com/"
+      ]
+    },
+    {
+      "name": "panmyodaw",
+      "fork": false,
+      "description": "Panmyodaw Yogurt is a web-based application for managing a yogurt business. The system includes customer, admin, and employee interfaces for order management, product listings, user management, and more.",
+      "language": "Java",
+      "stars": 1,
+      "pushedAt": "2025-06-26T18:23:32Z",
+      "homepage": null,
+      "topics": [],
+      "url": "https://github.com/VasudevAdhikari/panmyodaw",
+      "tagline": "User Management",
+      "summary": null,
+      "images": [],
+      "liveLinks": []
+    },
+    {
+      "name": "shopping-mall-database",
+      "fork": false,
+      "description": "This project is a comprehensive database management system designed for a modern shopping mall. It manages all aspects of mall operations including stores, food courts, customers, employees, suppliers, sales transactions, and feedback systems.",
+      "language": null,
+      "stars": 1,
+      "pushedAt": "2025-06-18T14:52:48Z",
+      "homepage": null,
+      "topics": [],
+      "url": "https://github.com/VasudevAdhikari/shopping-mall-database",
+      "tagline": "Moe Thiha (Vasudev Adhikari)",
+      "summary": "This project is a comprehensive database management system designed for a modern shopping mall. It manages all aspects of mall operations including stores, food courts, customers, employees, suppliers, sales transactions, and feedback systems.",
+      "images": [],
+      "liveLinks": []
+    },
+    {
+      "name": "depa-water-ordering",
+      "fork": false,
+      "description": "Just a water ordering system for our semester.",
+      "language": "HTML",
+      "stars": 1,
+      "pushedAt": "2025-06-04T17:58:10Z",
+      "homepage": null,
+      "topics": [],
+      "url": "https://github.com/VasudevAdhikari/depa-water-ordering"
+    },
+    {
+      "name": "VasudevAdhikari",
+      "fork": false,
+      "description": "Config files for my GitHub profile.",
+      "language": null,
+      "stars": 0,
+      "pushedAt": "2025-06-01T16:10:13Z",
+      "homepage": "https://github.com/VasudevAdhikari",
+      "topics": [
+        "config",
+        "github-config"
+      ],
+      "url": "https://github.com/VasudevAdhikari/VasudevAdhikari",
+      "tagline": ", also known as",
+      "summary": "Hello! I'm **Moe Thiha**, also known as **Vasudev Adhikari**. I'm a 19-year-old student from **Pyin Oo Lwin, Myanmar**, currently studying **Knowledge Engineering** at the **University of Computer Studies Yangon (UCSY)**. &nbsp; &nbsp;",
+      "images": [],
+      "liveLinks": [
+        "https://www.youtube.com/@mmlogicgallery",
+        "https://youtu.be/yVaHA0G7YIs",
+        "https://t.me/moethihaAdk"
+      ]
+    }
+  ]
+}

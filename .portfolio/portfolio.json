@@ -1,0 +1,529 @@
+{
+  "site": {
+    "url": "https://vasudevadhikari.github.io/portfolio/",
+    "lang": "en",
+    "titleSuffix": "AI systems, education and software",
+    "description": "Moe Thiha (Vasudev Adhikari) trains NLP and computer-vision models, builds RAG and agent systems, and ships web and React Native apps.",
+    "ogDescription": "I train models, build RAG and AI agents, and ship web and cross-platform apps.",
+    "personDescription": "Moe Thiha builds machine-learning models, AI applications, web products, and cross-platform apps.",
+    "keywords": [
+      "AI systems",
+      "Knowledge Engineering",
+      "Deep learning",
+      "Retrieval-Augmented Generation",
+      "AI agents",
+      "Natural language processing",
+      "Computer vision",
+      "React Native"
+    ],
+    "cname": false
+  },
+  "person": {
+    "firstName": "Moe",
+    "lastName": "Thiha",
+    "alias": "Vasudev Adhikari",
+    "title": "AI Systems Engineer",
+    "email": "artsvasudev@gmail.com",
+    "location": {
+      "city": "Yangon",
+      "country": "Myanmar",
+      "countryCode": "MM",
+      "timezone": "Asia/Yangon"
+    },
+    "languages": ["Burmese", "English", "Nepali", "Hindi"],
+    "languageCodes": ["my", "en", "ne", "hi"],
+    "photos": {
+      "portrait": "assets/img/portrait.webp",
+      "portraitAlt": "Moe Thiha wearing glasses and a dark shirt, facing forward",
+      "about": "assets/img/about.webp",
+      "aboutAlt": "Moe Thiha in a black-and-white side portrait"
+    }
+  },
+  "socials": [
+    {
+      "network": "github",
+      "url": "https://github.com/VasudevAdhikari",
+      "handle": "@VasudevAdhikari"
+    },
+    {
+      "network": "youtube",
+      "url": "https://www.youtube.com/@mmlogicgallery",
+      "handle": "@mmlogicgallery"
+    },
+    {
+      "network": "telegram",
+      "url": "https://t.me/moethihaAdk",
+      "handle": "@moethihaAdk"
+    }
+  ],
+  "hero": {
+    "intro": "I train deep-learning models for NLP and computer vision, build advanced RAG systems and AI agents, and ship web and cross-platform apps with React Native.",
+    "cta": "Explore selected work",
+    "orb": "Let's talk",
+    "heroLinks": ["github", "youtube", "telegram"],
+    "hudTag": "ID · Vasudev",
+    "hudStatus": "Status · building"
+  },
+  "about": {
+    "statement": "I'm Moe Thiha (Vasudev Adhikari), an AI engineer who builds models from scratch and turns language, vision, and retrieval into working applications.",
+    "paragraphs": [
+      "I study Knowledge Engineering at the University of Computer Studies Yangon. I train deep-learning models for natural language processing and computer vision, and build models from scratch when the problem calls for it. I also adapt existing models with machine-learning and heuristic methods.",
+      "For AI applications, I build advanced retrieval-augmented generation systems and agents, then evaluate how they behave. I also develop websites and cross-platform apps with React Native, keeping the architecture tied to the people and workflows the product needs to serve."
+    ],
+    "sign": "Building from Yangon, Myanmar.",
+    "caption": "Yangon, Myanmar"
+  },
+  "build": {
+    "heading": "Five Things That Excite Me.",
+    "aside": "Five crafts I keep coming back to, from model weights to working products.",
+    "rows": [
+      {
+        "title": "Models",
+        "description": "I train models from scratch or adapt existing ones, choosing heuristics, machine learning, or deep learning for the problem.",
+        "viz": "agents"
+      },
+      {
+        "title": "AI Apps",
+        "description": "I build RAG systems, AI agents, and evaluations that make model behavior more useful to people.",
+        "viz": "launch"
+      },
+      {
+        "title": "Systems",
+        "description": "I turn business problems into clear roles, data flows, services, and architecture before implementation.",
+        "viz": "code"
+      },
+      {
+        "title": "Developing",
+        "description": "I build websites and cross-platform applications, including mobile products with React Native.",
+        "viz": "design"
+      }
+    ]
+  },
+  "work": {
+    "heading": "Selected projects.",
+    "aside": "Models, platforms, and products built to solve a real problem.",
+    "projects": [
+      {
+        "name": "EGILS",
+        "tagline": "Grounded AI inside a connected learning platform.",
+        "description": "A distributed web and mobile learning platform joining course delivery, grounded AI, governance, signatures, identity checks, certificates, and financial workflows for institutions.",
+        "stack": ["FastAPI", "React", "React Native", "PostgreSQL", "LangGraph", "Docker"],
+        "media": [
+          {
+            "src": "work/egils1.jpg",
+            "alt": "First-prize certificate for EGILS at the UCSY Product Show and Job Fair 2026",
+            "label": "Award"
+          },
+          {
+            "src": "work/egils2.jpg",
+            "alt": "The EGILS project team at the UCSY Product Show and Job Fair",
+            "label": "Team"
+          }
+        ],
+        "links": [
+          {
+            "label": "Case study",
+            "href": "#egils-case"
+          },
+          {
+            "label": "Infrastructure",
+            "href": "https://github.com/VasudevAdhikari/EGILS-infra"
+          },
+          {
+            "label": "API",
+            "href": "https://github.com/VasudevAdhikari/EGILS-api"
+          },
+          {
+            "label": "Mobile",
+            "href": "https://github.com/VasudevAdhikari/EGILS-mobile"
+          },
+          {
+            "label": "Web",
+            "href": "https://github.com/VasudevAdhikari/EGILS-web"
+          },
+          {
+            "label": "AI",
+            "href": "https://github.com/VasudevAdhikari/EGILS-ai"
+          },
+          {
+            "label": "Mock bank",
+            "href": "https://github.com/VasudevAdhikari/EGILS-mock-bank"
+          }
+        ],
+        "accent": "#57d6b5",
+        "address": "6 connected repositories · private for now",
+        "note": "Sept 2026 · Winner, UCSY Product Show & Job Fair · Gen AI Engineer & Full-Stack",
+        "cursor": "Explore case study"
+      },
+      {
+        "name": "Burmese Adapter",
+        "tagline": "Burmese prompts for image generation.",
+        "description": "A 20.75M-parameter LaBSE-to-CLIP adapter that enables native Burmese text prompts with frozen Stable Diffusion 1.5. I trained a compact bridge between language and image-generation representations.",
+        "stack": ["PyTorch", "LaBSE", "CLIP", "Stable Diffusion", "Hugging Face"],
+        "media": [
+          {
+            "src": "work/real-distillation-architecture.jpg",
+            "alt": "Model architecture for the Burmese LaBSE-to-CLIP adapter",
+            "label": "Architecture"
+          }
+        ],
+        "links": [
+          {
+            "label": "Workflow architecture (PDF)",
+            "href": "assets/work/SystemArchitectureAndWorkflow.pdf"
+          },
+          {
+            "label": "Proposed solution (PDF)",
+            "href": "assets/work/ProposedSolution.pdf"
+          }
+        ],
+        "accent": "#a68cff",
+        "address": "LaBSE → adapter → frozen SD 1.5",
+        "note": "Sept 2026 · Machine Learning Engineer",
+        "cursor": "View architecture"
+      },
+      {
+        "name": "University Management System",
+        "tagline": "University work, in one place.",
+        "description": "A secure, scalable web platform for centralized administration, course management, and enhanced collaboration between executives, instructors, and students.",
+        "keywords": ["Courses", "Instructors", "Students", "Batches", "Semesters", "Dashboard", "Analytics", "Results", "Assignments", "Enrollments"],
+        "stack": ["Django", "JavaScript", "HTML", "CSS"],
+        "media": [
+          {
+            "src": "work/ums1.jpg",
+            "alt": "Moe Thiha presenting the University Management System at UCSY",
+            "label": "Project"
+          },
+          {
+            "src": "work/ums2.jpg",
+            "alt": "Second-prize certificate for the University Management System at UCSY 2025",
+            "label": "Award"
+          }
+        ],
+        "links": [
+          {
+            "label": "Source",
+            "href": "https://github.com/VasudevAdhikari/ums"
+          }
+        ],
+        "accent": "#57d6b5",
+        "address": "github.com/VasudevAdhikari/ums",
+        "note": "Aug 2025 · First Runner-Up, UCSY Product Show & Job Fair",
+        "repo": "ums",
+        "language": "JavaScript",
+        "cursor": "View source"
+      },
+      {
+        "name": "Pan Myo Daw",
+        "tagline": "A web platform for a yogurt business.",
+        "description": "Panmyodaw Yogurt is a web-based application for managing a yogurt business. It gives customers, admins, and employees dedicated tools for orders, product listings, and user management.",
+        "stack": ["Java", "HTML", "CSS"],
+        "media": [
+          {
+            "src": "work/panmyodaw.svg",
+            "alt": "A yogurt shop order flow with product cards and a simple order summary",
+            "label": "Overview"
+          }
+        ],
+        "links": [
+          {
+            "label": "Source",
+            "href": "https://github.com/VasudevAdhikari/panmyodaw"
+          }
+        ],
+        "accent": "#ffa078",
+        "address": "github.com/VasudevAdhikari/panmyodaw",
+        "repo": "panmyodaw",
+        "language": "Java",
+        "cursor": "View source"
+      }
+    ],
+    "archive": {
+      "githubUser": "VasudevAdhikari",
+      "heading": "Public repositories",
+      "note": "A hand-picked set of public repositories. Private EGILS source links are listed with that project.",
+      "hidden": [
+        "pic-whisperer",
+        "Portfolio",
+        "depression-detection",
+        "manomyr",
+        "reminder-system",
+        "video-call",
+        "moegpt",
+        "shopping-mall-database"
+      ]
+    }
+  },
+  "bands": {
+    "outline": ["Driven by curiosity", "Continuous improvement", "Commitment to lifelong learning", "Driven by curiosity"],
+    "accent": ["Continuous improvement", "Commitment to lifelong learning", "Driven by curiosity", "Continuous improvement"]
+  },
+  "stack": {
+    "heading": "Ball knowledge.",
+    "aside": "The languages, frameworks, and methods in my current rotation.",
+    "groups": [
+      { "title": "Languages", "items": ["C++", "Java", "Python", "JavaScript", "Kotlin"] },
+      { "title": "Web and apps", "items": ["HTML", "CSS", "React", "React Native", "Android", "Jetpack Compose"] },
+      { "title": "Backend and data", "items": ["FastAPI", "Django", "JavaEE", "PostgreSQL", "MySQL", "SQLite", "Room DB"] },
+      { "title": "AI and data", "items": ["Machine learning", "Deep learning", "NLP", "Computer vision", "Data modeling", "PyTorch", "Scikit-learn", "Hugging Face", "RAG", "AI Evals"] },
+      { "title": "Tools and workflows", "items": ["Docker", "Git", "GitHub", "Gemini API", "LangChain", "LangGraph", "Fine-tuning", "Gradio", "pandas", "NumPy", "Claude", "Copilot"] }
+    ],
+    "pit": [
+      { "name": "C++", "icon": "cplusplus", "color": "#659ad2", "tier": 2 },
+      { "name": "Java", "icon": "openjdk", "color": "#f89820", "tier": 2 },
+      { "name": "Python", "icon": "python", "color": "#5b9bd5", "tier": 1 },
+      { "name": "FastAPI", "icon": "fastapi", "color": "#32b8a5", "tier": 1 },
+      { "name": "Django", "icon": "django", "color": "#58b78c", "tier": 1 },
+      { "name": "JavaEE", "tier": 3 },
+      { "name": "HTML", "tier": 2 },
+      { "name": "CSS", "tier": 2 },
+      { "name": "JavaScript", "icon": "javascript", "color": "#f0db4f", "tier": 1 },
+      { "name": "React", "icon": "react", "color": "#61dafb", "tier": 2 },
+      { "name": "React Native", "icon": "react", "color": "#61dafb", "tier": 2 },
+      { "name": "Docker", "icon": "docker", "color": "#3aa0f0", "tier": 2 },
+      { "name": "Git", "icon": "git", "color": "#f05032", "tier": 2 },
+      { "name": "GitHub", "icon": "github", "color": "#e9ecf5", "tier": 2 },
+      { "name": "Gemini API", "icon": "googlegemini", "color": "#8e79f7", "tier": 2 },
+      { "name": "Android", "icon": "android", "color": "#78c257", "tier": 2 },
+      { "name": "Data modeling", "tier": 3 },
+      { "name": "Jetpack Compose", "icon": "jetpackcompose", "color": "#65a9ff", "tier": 2 },
+      { "name": "Machine learning", "tier": 3 },
+      { "name": "Deep learning", "tier": 3 },
+      { "name": "NLP", "tier": 3 },
+      { "name": "CV", "tier": 3 },
+      { "name": "Kotlin", "icon": "kotlin", "color": "#a97bff", "tier": 1 },
+      { "name": "PostgreSQL", "icon": "postgresql", "color": "#6b8ef0", "tier": 2 },
+      { "name": "MySQL", "icon": "mysql", "color": "#4479a1", "tier": 2 },
+      { "name": "SQLite", "icon": "sqlite", "color": "#7eb6df", "tier": 2 },
+      { "name": "Room DB", "icon": "sqlite", "color": "#7eb6df", "tier": 2 },
+      { "name": "PyTorch", "icon": "pytorch", "color": "#ee4c2c", "tier": 2 },
+      { "name": "LangChain", "icon": "langchain", "color": "#77aa54", "tier": 2 },
+      { "name": "LangGraph", "icon": "langchain", "color": "#77aa54", "tier": 2 },
+      { "name": "Fine-tuning", "tier": 3 },
+      { "name": "Gradio", "tier": 2 },
+      { "name": "Hugging Face", "icon": "huggingface", "color": "#ffcc4d", "tier": 2 },
+      { "name": "pandas", "icon": "pandas", "color": "#150458", "tier": 2 },
+      { "name": "NumPy", "icon": "numpy", "color": "#4dabcf", "tier": 2 },
+      { "name": "Scikit-learn", "icon": "scikitlearn", "color": "#f7931e", "tier": 2 },
+      { "name": "RAG", "tier": 3 },
+      { "name": "Claude", "icon": "anthropic", "color": "#d2bca5", "tier": 2 },
+      { "name": "Copilot", "tier": 2 },
+      { "name": "AI Evals", "tier": 3 }
+    ]
+  },
+  "education": [
+    {
+      "date": "2010 – June 2022",
+      "title": "Matriculation",
+      "description": "Passed the matriculation examination in June 2022 with six subject distinctions."
+    },
+    {
+      "date": "2022 – Present",
+      "title": "Knowledge Engineering",
+      "description": "Studying at the University of Computer Studies Yangon (UCSY)."
+    }
+  ],
+  "interests": [
+    {
+      "title": "Model Building",
+      "description": "I train models from scratch and adapt existing ones. Heuristics, machine learning, deep learning, NLP, and computer vision all have a place when they fit the problem.",
+      "index": "01"
+    },
+    {
+      "title": "AI Implementation",
+      "description": "I build user-facing systems with existing AI and language models: advanced RAG, agents, retrieval workflows, and evaluations that make outputs easier to trust.",
+      "index": "02"
+    },
+    {
+      "title": "System Architecture",
+      "description": "I start with a business problem, map roles and constraints, and design the services and data flows before implementation.",
+      "index": "03"
+    },
+    {
+      "title": "Developing",
+      "description": "I build websites and cross-platform applications, including React Native products that share a single product experience across devices.",
+      "index": "04"
+    },
+    {
+      "title": "Agentic Coding",
+      "description": "I'm still building experience with agentic coding. I want to learn the methods behind it and become thoughtful about when to trust and guide an agent.",
+      "index": "05"
+    }
+  ],
+  "languagesProficiency": [
+    { "name": "Burmese", "level": "Native", "progress": 1 },
+    { "name": "English", "level": "Upper Intermediate", "progress": 0.76 },
+    { "name": "Hindi", "level": "Fluent", "progress": 0.9 },
+    { "name": "Nepali", "level": "Native", "progress": 1 }
+  ],
+  "egilsCaseStudy": {
+    "subtitle": "A distributed learning system for web and mobile.",
+    "summary": "EGILS connects course delivery, grounded AI, governance, identity, certificates, and financial workflows in one modular platform. Students, mentors, organizations, academic managers, financial managers, and system orchestrators work through coordinated applications.",
+    "repositories": [
+      { "name": "EGILS-infra", "url": "https://github.com/VasudevAdhikari/EGILS-infra", "description": "Docker Compose and shared infrastructure." },
+      { "name": "EGILS-api", "url": "https://github.com/VasudevAdhikari/EGILS-api", "description": "FastAPI services and the PostgreSQL system of record." },
+      { "name": "EGILS-mobile", "url": "https://github.com/VasudevAdhikari/EGILS-mobile", "description": "React Native and Expo learning app." },
+      { "name": "EGILS-web", "url": "https://github.com/VasudevAdhikari/EGILS-web", "description": "React portals for learners, mentors, and administrators." },
+      { "name": "EGILS-ai", "url": "https://github.com/VasudevAdhikari/EGILS-ai", "description": "Grounded retrieval, generation, quizzes, and examinations." },
+      { "name": "EGILS-mock-bank", "url": "https://github.com/VasudevAdhikari/EGILS-mock-bank", "description": "Development banking and transfer workflows." }
+    ],
+    "capabilities": [
+      "The root EGILS-infra repository coordinates the services through Docker Compose, a shared network, and PostgreSQL with pgvector.",
+      "The React 18 web app provides role-based course discovery, enrollment, proposals, organization management, analytics, assessments, certificates, AI chat, and live sessions, using React Router, TanStack Query/Table, Tailwind, i18next, charts, Framer Motion, Socket.io, ZegoCloud, and React Flow.",
+      "The React Native and Expo app brings course browsing, lessons, quizzes, assignments, AI chat, certificates, banking, notifications, and profiles to mobile, with React Navigation, secure storage, Expo media tools, Reanimated, WebView, Socket.io, and TanStack Query.",
+      "FastAPI services use SQLModel, SQLAlchemy, Pydantic, PostgreSQL, pgvector, and Alembic to manage users, organizations, courses, assessments, enrollments, certificates, wallets, transactions, chat, notifications, and identity data.",
+      "Authentication supports passwords, OTP, JWT sessions, HTTP-only cookies on web, bearer tokens on mobile, account recovery, and facial verification for sensitive flows; REST APIs and WebSockets carry application and live-session updates.",
+      "The AI service uses LangGraph, LangChain, Gemini or Groq, Transformers, Sentence Transformers, and PyTorch. It enhances queries, retrieves course documents and transcripts with embeddings and maximum marginal relevance, compresses context, references source lessons, uses conversation history, and returns grounded responses that can stream over server-sent events.",
+      "AI workflows also generate quizzes and certificate exams, track resource use, and maintain communication preferences and conversational memories.",
+      "The browser creates ECDSA P-256 signing keys with Web Crypto; private keys stay in IndexedDB on the user's device, while the backend verifies SHA-256 signatures, canonicalized payloads, signer eligibility, and a 15-minute replay window. Key replacement and recovery are governed workflows.",
+      "Facial verification combines InsightFace embeddings with MediaPipe and OpenCV pose checks during a randomized challenge, then issues a short-lived verification token for login or sensitive actions.",
+      "Course proposals coordinate ownership, revenue shares, resource budgets, organizations, departments, mentor stakeholders, and academic approvals. Approved certificates are generated as PDFs with QR verification and a SHA-256-derived identifier.",
+      "Wallets track balances, course payments, refunds, payouts, and mentor or organization shares. EGILS-mock-bank provides development accounts and transfer flows; it is an integration boundary for a production banking or payment provider.",
+      "Live lessons combine a video provider with WebSockets, Socket.io, scheduled attendance, and public joining windows; YouTube APIs, transcript extraction, email, and media storage support course delivery.",
+      "The modular repositories can be developed and replaced independently, with Dockerized local infrastructure and GitHub-based CI/CD for build, test, integration, and end-to-end workflows."
+    ],
+    "aiFeatures": [
+      "Query enhancement and semantic variations",
+      "Embedding retrieval with maximum marginal relevance",
+      "Context compression and source-lesson references",
+      "Conversation history and guarded database access",
+      "Grounded responses streamed to client applications",
+      "Quiz and certificate-exam generation",
+      "Usage tracking, preference signals, and memory"
+    ],
+    "recruiterKeywords": [
+      "Retrieval-Augmented Generation",
+      "LangGraph AI Workflows",
+      "Facial Recognition and Liveness Detection",
+      "ECDSA P-256 Digital Signatures",
+      "FastAPI Microservices Architecture",
+      "PostgreSQL and pgvector",
+      "React and React Native/Expo",
+      "JWT Authentication and Two-Factor Security",
+      "Dockerized Distributed Systems",
+      "AI-Powered EdTech Financial Orchestration"
+    ],
+    "designGoals": [
+      "Trusted",
+      "Secure",
+      "Accurate",
+      "Personalized",
+      "Scalable",
+      "Profitable",
+      "Transparent",
+      "Efficient",
+      "Governed",
+      "Institution-Controlled"
+    ],
+    "outcomes": [
+      "Confidence",
+      "Knowledge",
+      "Security",
+      "Identity",
+      "Integrity",
+      "Certificates",
+      "Revenue",
+      "Governance",
+      "Accessibility",
+      "Scalability"
+    ]
+  },
+  "projectIndex": [
+    {
+      "title": "Manomyr · Depression Detection System",
+      "date": "Feb 2026",
+      "description": "A multimodal AI research system using LSTM neural networks to analyze speech, text, and facial-expression signals for depression assessment.",
+      "repo": null
+    },
+    {
+      "title": "Depa Water Ordering System",
+      "date": "Semester project",
+      "description": "A Django app for coordinating water orders as a group during the semester.",
+      "repo": "https://github.com/VasudevAdhikari/depa-water-ordering"
+    }
+  ],
+  "leadership": [
+    {
+      "date": "September 2026",
+      "title": "Second Runner-Up · FITP Web Development Competition",
+      "description": "Earned second runner-up at the Future IT Professionals Web Development Competition 2026 at Kanaung Hub, MICT Park.",
+      "images": [
+        { "src": "work/fitp1.JPG", "alt": "Moe Thiha at the FITP Web Development Competition 2026" }
+      ],
+      "links": []
+    },
+    {
+      "date": "Oct 2023 – Present",
+      "title": "Founder & Instructor · MM Logic Gallery",
+      "description": "Created and delivered programming education content in C++, Python, and software engineering topics.",
+      "links": [
+        { "label": "YouTube channel", "url": "https://www.youtube.com/@mmlogicgallery" },
+        { "label": "C++ lesson", "url": "https://www.youtube.com/watch?v=6xLEpeyteCY&pp=ygUQbW0gbG9naWMgZ2FsbGVyedIHCQnzCAGHKiGM7w%3D%3D" },
+        { "label": "Programming lesson", "url": "https://www.youtube.com/watch?v=tUs7By9xln4&pp=ygUQbW0gbG9naWMgZ2FsbGVyeQ%3D%3D" },
+        { "label": "Software lesson", "url": "https://youtu.be/IFVzEW9AnJ4?si=t7cdn87tCasmbBkC" },
+        { "label": "Programming lesson", "url": "https://www.youtube.com/watch?v=LklxvzUN6A0&pp=ygUQbW0gbG9naWMgZ2FsbGVyeQ%3D%3D" }
+      ]
+    },
+    {
+      "date": "Oct 2024",
+      "title": "Basic to Advanced OOP with Java",
+      "description": "Published a step-by-step Java course that takes learners from first principles through object-oriented programming.",
+      "links": []
+    },
+    {
+      "date": "Aug 2023",
+      "title": "UCSY Documentary Video",
+      "description": "Scriptwriter, director, and video editor for a documentary about the University of Computer Studies Yangon.",
+      "links": [
+        { "label": "Watch documentary", "url": "https://youtu.be/yVaHA0G7YIs?si=yVi2U_mLZvSUB-xN" }
+      ]
+    },
+    {
+      "date": "Summer 2023",
+      "title": "Volunteer Nepali Teacher",
+      "description": "Taught Nepali language and literature to around 50 students at a summer school in Pyin Oo Lwin, Myanmar, covering stories, poems, grammar, and culture.",
+      "links": []
+    }
+  ],
+  "process": {
+    "heading": "Understand it. Build it. Improve it.",
+    "steps": [
+      {
+        "title": "Start with the workflow",
+        "text": "We get clear on who needs the product and the job it should make easier."
+      },
+      {
+        "title": "Build the useful slice",
+        "text": "I map the core flow and make a working version early, so the important choices can be tested in practice."
+      },
+      {
+        "title": "Ship and improve",
+        "text": "I tighten the rough edges, explain the trade-offs, and leave the next step clear."
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Let's talk",
+    "lede": "Building an AI, education, or full-stack project? Send me the idea, even if it's still rough. I'll reply by email.",
+    "emailSubject": "Hey Moe",
+    "emailButton": "Email me",
+    "copyButton": "Copy address"
+  },
+  "footer": {
+    "line": "Moe Thiha. AI Systems Engineer."
+  },
+  "theme": {
+    "preset": "gold"
+  },
+  "mascot": {
+    "name": "Vasudev Adhikari",
+    "hello": "hey, i'm vasudev adhikari. moe's ghost, sort of.",
+    "whoLine": "moe studies knowledge engineering and builds ai systems, platforms, and learning tools.",
+    "buildLine": "models, learning systems, backends, and apps. that's the current shape of it.",
+    "stackLine": "python, django, fastapi, and a few too many open tabs.",
+    "favoriteReason": "it puts university course and admin work in one place."
+  },
+  "seo": {
+    "consoleTitle": "Moe Thiha · AI Systems Engineer · Yangon"
+  }
+}

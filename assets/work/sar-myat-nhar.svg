@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="20" x2="1500" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#201C31"/>
+      <stop offset="1" stop-color="#111319"/>
+    </linearGradient>
+    <linearGradient id="book" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#B9A5FF"/>
+      <stop offset="1" stop-color="#7359C5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" rx="36" fill="url(#bg)"/>
+  <circle cx="1256" cy="415" r="380" fill="#A68CFF" fill-opacity=".08"/>
+  <path d="M0 726c300-98 466-24 703-87 322-85 588-136 897-60v321H0V726Z" fill="#14151C"/>
+  <text x="116" y="245" fill="#B6A2FF" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="5">OFFLINE DIGITAL LIBRARY</text>
+  <text x="112" y="344" fill="#F4F0FF" font-family="Arial,sans-serif" font-size="58" font-weight="700" letter-spacing="-2">Sar Myat Nhar</text>
+  <text x="116" y="397" fill="#BEB8CC" font-family="Arial,sans-serif" font-size="24">Books, readers, and makers in one app.</text>
+  <rect x="116" y="463" width="150" height="46" rx="23" fill="#302943" stroke="#A68CFF" stroke-opacity=".55"/>
+  <text x="143" y="493" fill="#D2C5FF" font-family="Arial,sans-serif" font-size="15" font-weight="700">READ</text>
+  <rect x="280" y="463" width="174" height="46" rx="23" fill="#292735" stroke="#E3BB74" stroke-opacity=".4"/>
+  <text x="305" y="493" fill="#E9D1A5" font-family="Arial,sans-serif" font-size="15" font-weight="700">PUBLISH</text>
+  <text x="116" y="778" fill="#7D778C" font-family="Arial,sans-serif" font-size="15" letter-spacing="3">KEEP A LIBRARY CLOSE</text>
+  <rect x="775" y="116" width="490" height="690" rx="48" fill="#080A10" stroke="#6B6380" stroke-width="3"/>
+  <rect x="793" y="134" width="454" height="654" rx="34" fill="#171821"/>
+  <rect x="946" y="151" width="148" height="12" rx="6" fill="#363642"/>
+  <text x="825" y="215" fill="#F3F0FB" font-family="Arial,sans-serif" font-size="19" font-weight="700">Your reading shelf</text>
+  <text x="825" y="244" fill="#9895A8" font-family="Arial,sans-serif" font-size="13">Stories ready when you are</text>
+  <rect x="1123" y="193" width="92" height="34" rx="17" fill="#302943"/>
+  <circle cx="1143" cy="210" r="8" fill="#E9C76F"/>
+  <text x="1158" y="215" fill="#F4E4B7" font-family="Arial,sans-serif" font-size="12" font-weight="700">240</text>
+  <rect x="825" y="282" width="174" height="248" rx="13" fill="#312849"/>
+  <rect x="1016" y="282" width="174" height="248" rx="13" fill="#28343B"/>
+  <rect x="825" y="282" width="174" height="161" rx="13" fill="url(#book)"/>
+  <rect x="1016" y="282" width="174" height="161" rx="13" fill="#6BA7A2"/>
+  <circle cx="911" cy="362" r="42" fill="#EADBF9" fill-opacity=".72"/>
+  <path d="M890 371c12-29 34-35 45-18 7 11 4 25-13 39m16-3 17 10" stroke="#4F3E83" stroke-width="5" stroke-linecap="round"/>
+  <path d="M1046 403c29-71 65-71 96 0" stroke="#DDF1DB" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="1095" cy="348" r="21" fill="#F0D28A"/>
+  <text x="845" y="474" fill="#F2EAFD" font-family="Arial,sans-serif" font-size="14" font-weight="700">A QUIET SKY</text>
+  <text x="845" y="502" fill="#B9B0C7" font-family="Arial,sans-serif" font-size="12">Continue reading</text>
+  <text x="1036" y="474" fill="#E7F5F0" font-family="Arial,sans-serif" font-size="14" font-weight="700">RIVER NOTES</text>
+  <text x="1036" y="502" fill="#A9B6B7" font-family="Arial,sans-serif" font-size="12">By your community</text>
+  <text x="825" y="584" fill="#F3F0FB" font-family="Arial,sans-serif" font-size="17" font-weight="700">Made for every role</text>
+  <rect x="825" y="609" width="390" height="51" rx="12" fill="#22232E"/>
+  <circle cx="854" cy="634" r="12" fill="#A68CFF" fill-opacity=".3"/>
+  <path d="M849 637c2-6 8-6 10 0m-5-8v5" stroke="#C6B8FF" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="880" y="640" fill="#D8D5E4" font-family="Arial,sans-serif" font-size="14">Readers find books and keep their progress</text>
+  <rect x="825" y="675" width="390" height="51" rx="12" fill="#22232E"/>
+  <circle cx="854" cy="700" r="12" fill="#E9C76F" fill-opacity=".26"/>
+  <path d="M849 700h10m-5-5v10" stroke="#F1D58C" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="880" y="706" fill="#D8D5E4" font-family="Arial,sans-serif" font-size="14">Authors publish; admins care for the shelf</text>
+  <rect x="973" y="767" width="95" height="5" rx="2.5" fill="#6B6879"/>
+</svg>

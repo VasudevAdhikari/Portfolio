@@ -1,642 +1,874 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Moe Thiha (Vasudev Adhikari) · AI Systems Engineer | AI systems, education and software</title>
+    <meta name="description" content="Moe Thiha (Vasudev Adhikari) trains NLP and computer-vision models, builds RAG and agent systems, and ships web and React Native apps." />
+    <meta name="author" content="Moe Thiha" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#07080b" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="canonical" href="https://vasudevadhikari.github.io/portfolio/" />
+    <link rel="sitemap" type="application/xml" href="sitemap.xml" />
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Moe Thiha (Vasudev Adhikari) Portfolio</title>
-    <!-- Poppins Font -->
-    <link href="https://fonts.googleapis.com/css?family=Poppins:400,600,700&display=swap" rel="stylesheet">
-    <!-- Font Awesome for icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-    <!-- External CSS -->
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="images/moethiha4.png" type="image/jpg">
-</head>
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Vasudev Adhikari" />
+    <meta property="og:url" content="https://vasudevadhikari.github.io/portfolio/" />
+    <meta property="og:title" content="Moe Thiha (Vasudev Adhikari) · AI Systems Engineer" />
+    <meta property="og:description" content="I train models, build RAG and AI agents, and ship web and cross-platform apps." />
+    <meta property="og:image" content="https://vasudevadhikari.github.io/portfolio/assets/img/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Moe Thiha, Vasudev Adhikari, AI Systems Engineer" />
+    <meta property="profile:first_name" content="Moe" />
+    <meta property="profile:last_name" content="Thiha" />
+    <meta property="profile:username" content="Vasudev Adhikari" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Moe Thiha (Vasudev Adhikari) · AI Systems Engineer" />
+    <meta name="twitter:description" content="I train models, build RAG and AI agents, and ship web and cross-platform apps." />
+    <meta name="twitter:image" content="https://vasudevadhikari.github.io/portfolio/assets/img/og.jpg" />
 
-<body>
-    <nav class="top-nav" id="top-nav">
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#education">Education</a></li>
-        </ul>
-        <div class="nav-actions" style="display:hidden !important; opacity:0;">
-            <button id="theme-toggle" aria-label="Toggle dark/light mode">
-                <i class="fas fa-moon"></i>
-            </button>
-        </div>
-    </nav>
-    <!-- Dynamic Background -->
-    <div class="dynamic-bg"></div>
-    <!-- Animated Bubbles -->
-    <div class="bubbles-bg"></div>
-    <!-- Page Loader -->
-    <div id="loader">
-        <div class="loader-content">
-            <i class="fas fa-spinner fa-spin"></i>
-            <span>Loading Portfolio...</span>
-        </div>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+    <link rel="preload" href="assets/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/img/portrait.webp" as="image" fetchpriority="high" />
+    <link rel="stylesheet" href="assets/css/main.css?v=202612292055" />
+    <style>:root { --name-fit: 1.000; --alias-fit: 0.469; --contact-fit: 1.000; }</style>
+    <script>
+      document.documentElement.classList.replace("no-js", "js");
+      setTimeout(function () {
+        if (!window.__booted) document.documentElement.classList.add("reveal-all");
+      }, 3500);
+      setTimeout(function () {
+        var p = document.querySelector("[data-preloader]");
+        if (p && !p.classList.contains("is-done")) document.documentElement.classList.add("reveal-all");
+      }, 12000);
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://vasudevadhikari.github.io/portfolio/#website",
+            "url": "https://vasudevadhikari.github.io/portfolio/",
+            "name": "Vasudev Adhikari",
+            "alternateName": "Moe Thiha",
+            "inLanguage": "en",
+            "publisher": {
+              "@id": "https://vasudevadhikari.github.io/portfolio/#person"
+            }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://vasudevadhikari.github.io/portfolio/#profile",
+            "url": "https://vasudevadhikari.github.io/portfolio/",
+            "name": "Moe Thiha (Vasudev Adhikari)",
+            "isPartOf": {
+              "@id": "https://vasudevadhikari.github.io/portfolio/#website"
+            },
+            "dateModified": "2026-12-29",
+            "mainEntity": {
+              "@id": "https://vasudevadhikari.github.io/portfolio/#person"
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://vasudevadhikari.github.io/portfolio/#person",
+            "name": "Moe Thiha",
+            "givenName": "Moe",
+            "familyName": "Thiha",
+            "alternateName": [
+              "Vasudev Adhikari"
+            ],
+            "jobTitle": "AI Systems Engineer",
+            "description": "Moe Thiha builds machine-learning models, AI applications, web products, and cross-platform apps.",
+            "url": "https://vasudevadhikari.github.io/portfolio/",
+            "image": "https://vasudevadhikari.github.io/portfolio/assets/img/portrait.webp",
+            "email": "mailto:artsvasudev@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Yangon",
+              "addressCountry": "MM"
+            },
+            "knowsLanguage": [
+              "my",
+              "en",
+              "ne",
+              "hi"
+            ],
+            "knowsAbout": [
+              "AI systems",
+              "Knowledge Engineering",
+              "Deep learning",
+              "Retrieval-Augmented Generation",
+              "AI agents",
+              "Natural language processing",
+              "Computer vision",
+              "React Native"
+            ],
+            "sameAs": [
+              "https://github.com/VasudevAdhikari",
+              "https://www.youtube.com/@mmlogicgallery",
+              "https://t.me/vasudevMoethiha",
+              "https://www.kaggle.com/vasudevadkarts"
+            ],
+            "workExample": [
+              {
+                "@type": "SoftwareSourceCode",
+                "name": "EGILS",
+                "url": "#egils-case",
+                "codeRepository": "https://github.com/VasudevAdhikari/EGILS-infra",
+                "description": "A distributed web and mobile learning platform joining course delivery, grounded AI, governance, signatures, identity checks, certificates, and financial workflows for institutions."
+              },
+              {
+                "@type": "SoftwareSourceCode",
+                "name": "Burmese Adapter",
+                "url": "assets/work/SystemArchitectureAndWorkflow.pdf",
+                "description": "A 20.75M-parameter LaBSE-to-CLIP adapter that enables native Burmese text prompts with frozen Stable Diffusion 1.5. I trained a compact bridge between language and image-generation representations."
+              },
+              {
+                "@type": "SoftwareSourceCode",
+                "name": "University Management System",
+                "codeRepository": "https://github.com/VasudevAdhikari/ums",
+                "description": "A secure, scalable web platform for centralized administration, course management, and enhanced collaboration between executives, instructors, and students.",
+                "programmingLanguage": "JavaScript"
+              },
+              {
+                "@type": "SoftwareSourceCode",
+                "name": "Pan Myo Daw",
+                "codeRepository": "https://github.com/VasudevAdhikari/panmyodaw",
+                "description": "Panmyodaw Yogurt is a web-based application for managing a yogurt business. It gives customers, admins, and employees dedicated tools for orders, product listings, and user management.",
+                "programmingLanguage": "Java"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+      <link rel="stylesheet" href="assets/css/custom.css" />
+      <link rel="stylesheet" href="assets/css/selected-projects.css" />
+  </head>
+
+  <body>
+    <!--email_off-->
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="preloader" aria-hidden="true" data-preloader>
+      <svg class="preloader__loop" viewBox="0 0 860 520" aria-hidden="true">
+        <path pathLength="1" d="M92 264 C76 180 147 91 250 98 C320 103 333 53 425 72 C514 90 537 43 617 96 C705 153 784 184 761 271 C743 342 786 380 712 427 C642 471 583 435 507 460 C432 485 386 455 310 463 C228 472 208 424 147 396 C86 368 109 327 92 264 Z" />
+      </svg>
+      <span class="preloader__word">Vasudev Adhikari</span>
+      <span class="preloader__pct"><span data-preloader-pct>0</span>%</span>
     </div>
-    <!-- Main Content -->
-    <main>
-        <!-- Header / Hero Section -->
-        <section class="hero animate-pop" id="home">
-            <div class="hero-content">
-                <div class="hero-images">
-                    <div class="profile-img-flip" id="profile-img-flip">
-                        <img src="images/moethiha4.png" alt="Moe Thiha Photo 1" class="profile-img img-1 active"
-                            data-index="1">
-                        <img src="images/moethiha2.jpg" alt="Moe Thiha Photo 2" class="profile-img img-2"
-                            data-index="2">
-                        <img src="images/moethiha3.png" alt="Moe Thiha Photo 3" class="profile-img img-3"
-                            data-index="3">
-                    </div>
-                </div>
-                <div class="hero-text">
-                    <h1 class="animated-text">Moe Thiha <span>(Vasudev Adhikari)</span></h1>
-                    <p class="subtitle">B.Sc. (Knowledge Engineering) Student <br>
-                        AI & Software Systems Engineer
-                    </p>
-                    <div class="contact-info">
-                        <a href="tel:+959989377380"><i class="fas fa-phone"></i> +959989377380</a>
-                        <a href="tel:+959258388001"><i class="fas fa-phone"></i> +959258388001</a>
-                        <a href="mailto:artsvasudev@gmail.com"><i class="fas fa-envelope"></i> artsvasudev@gmail.com</a>
-                        <a href="mailto:moethiha@ucsy.edu.mm"><i class="fas fa-envelope"></i>
-                            moethiha@ucsy.edu.mm</a>
-                    </div>
-                    <div class="personal-info">
-                        <span><i class="fas fa-map-marker-alt"></i> Depa Hostel, UCSY, No. (3) Main Road, Shwe Pyi Thar, Yangon</span>
-                        <span><i class="fas fa-user"></i> Male</span>
-                        <span><i class="fas fa-birthday-cake"></i> 7 June 2005 (Age 21)</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- Skills Section -->
-        <section class="skills-section animate-fadein">
-            <h2><i class="fas fa-book"></i> Abstract</h2>
-            <p class="skills-abstract">Computer Science student passionate about Artificial Intelligence, Generative AI, and software architecture. Experienced in system design, data modeling, project coordination, and team collaboration through academic and personal projects. Driven by curiosity, continuous improvement, and a commitment to lifelong learning.</p>
-        </section>
-        <section class="skills-section animate-fadein" id="skills">
-            <h2><i class="fas fa-tools"></i> Skills & Languages</h2>
-            <div class="skills-lists">
-                <div>
-                    <h3><i class="fas fa-laptop-code"></i> Technical Skills</h3>
-                    <ul>
-                        <li><i class="fas fa-cubes"></i> Software Architecture and System Design</li>
-                        <li><i class="fas fa-robot"></i> AI and Machine Learning</li>
-                        <li><i class="fas fa-database"></i> Database Design and Data Modeling</li>
-                        <li><i class="fas fa-globe"></i> Full Stack Web Development</li>
-                    </ul>
-                </div>
-                <div>
-                    <h3><i class="fas fa-user-graduate"></i> Soft Skills</h3>
-                    <ul>
-                        <li><i class="fas fa-project-diagram"></i> Technical Project Leadership</li>
-                        <li><i class="fas fa-users"></i> Team Coordination</li>
-                        <li><i class="fas fa-lightbulb"></i> Problem Solving</li>
-                        <li><i class="fas fa-search"></i> Micromanagement</li>
-                        <li><i class="fas fa-share-alt"></i> Knowledge Sharing</li>
-                    </ul>
-                </div>
-                <div>
-                    <h3><i class="fas fa-language"></i> Languages</h3>
-                    <ul>
-                        <li><i class="fas fa-comment"></i> Burmese (Fluent)</li>
-                        <li><i class="fas fa-comment"></i> English (Fluent)</li>
-                        <li><i class="fas fa-comment"></i> Nepali (Fluent)</li>
-                        <li><i class="fas fa-comment"></i> Hindi (Fluent)</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-        <section class="tools-section animate-fadein">
-            <h2><i class="fas fa-toolbox"></i> Tools & Technology</h2>
-            <div class="tools-lists">
-                <div>
-                    <h3><i class="fas fa-code"></i> Programming Experiences</h3>
-                    <ul>
-                        <li><i class="fab fa-python"></i> Python</li>
-                        <li><i class="fab fa-js"></i> JavaScript</li>
-                        <li><i class="fab fa-java"></i> Java</li>
-                        <li><i class="fas fa-code"></i> C++</li>
-                        <li><i class="fas fa-mobile-alt"></i> Kotlin</li>
-                    </ul>
-                </div>
-                <div>
-                    <h3><i class="fas fa-brain"></i> Artificial Intelligence</h3>
-                    <ul>
-                        <li><i class="fas fa-chart-line"></i> Heuristic & Statistical Methods</li>
-                        <li><i class="fas fa-network-wired"></i> Deep Learning</li>
-                        <li><i class="fas fa-comments"></i> NLP</li>
-                        <li><i class="fas fa-image"></i> CV</li>
-                        <li><i class="fas fa-project-diagram"></i> Multimodal Learning</li>
-                    </ul>
-                </div>
-                <div>
-                    <h3><i class="fas fa-server"></i> Backend Frameworks</h3>
-                    <ul>
-                        <li><i class="fas fa-feather"></i> Django</li>
-                        <li><i class="fas fa-bolt"></i> FastAPI</li>
-                        <li><i class="fas fa-cogs"></i> Java EE</li>
-                    </ul>
-                </div>
-                <div>
-                    <h3><i class="fas fa-tools"></i> Version Control & DevOps</h3>
-                    <ul>
-                        <li><i class="fab fa-git"></i> Git & GitHub</li>
-                        <li><i class="fab fa-docker"></i> Docker</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-        <!-- Projects Section -->
-        <section class="projects-section animate-slidein" id="projects">
-            <h2><i class="fas fa-project-diagram"></i> Projects</h2>
-            <div class="projects-list">
-                <div class="project-card">
-                    <h3>EGILS (Enterprise Grounded Intelligent Learning System)</h3>
-                    <span class="project-date">Complete by Sep 2026</span>
-                    <p>Enterprise-scale educational ecosystem for course workflows, finance, IP management, and access control.</p>
-                    <a href="#" class="project-link" id="open-egils-lightbox"><i class="fas fa-link"></i> View Details</a>
-                </div>
-                <div class="project-card">
-                    <h3>Manomyr : Depression Detection System</h3>
-                    <span class="project-date">Feb 2026</span>
-                    <p>Multimodal AI system using text, speech, and facial expression features to assess depression risk.</p>
-                    <a href="#" class="project-link" id="open-manomyr-lightbox"><i class="fas fa-link"></i> View Details</a>
-                </div>
-                <div class="project-card">
-                    <h3>Sar Myat Nhar : The Sarpay Sphere</h3>
-                    <span class="project-date">Sept 2025</span>
-                    <p>Android digital library app where readers browse books, earn coins, authors publish content, and admins oversee the platform.</p>
-                    <a href="https://github.com/VasudevAdhikari/SarMyatNhar-TheSarPaySphere" target="_blank" class="project-link"><i class="fas fa-link"></i> View Project</a>
-                </div>
-                <div class="project-card">
-                    <h3>University Management System</h3>
-                    <span class="project-date">Aug 2025</span>
-                    <p>Completed web-based academic system; second prize winner at Product Show and Job Fair UCSY 2025.</p>
-                    <a href="https://github.com/VasudevAdhikari/ums" target="_blank" class="project-link"><i class="fas fa-link"></i> View Project</a>
-                </div>
-                <div class="project-card">
-                    <h3>Own Chatbot using Django & Gemini API</h3>
-                    <span class="project-date">Dec 2024</span>
-                    <p>Developed a custom chatbot using Django and Gemini API.</p>
-                    <a href="https://github.com/VasudevAdhikari/moegpt" class="project-link"><i class="fas fa-link"></i> View Project</a>
-                </div>
-                <div class="project-card">
-                    <h3>E-commerce Website for Panmyodaw Yogurt</h3>
-                    <span class="project-date">Sept 2024</span>
-                    <p>Developed a full-featured e-commerce website for a Yogurt Company.</p>
-                    <a href="https://github.com/VasudevAdhikari/panmyodaw" class="project-link"><i class="fas fa-link"></i> View Project</a>
-                </div>
-                <div class="project-card">
-                    <h3>Shopping Mall Finances Database Project</h3>
-                    <span class="project-date">Mar 2024</span>
-                    <p>Designed and implemented a database for shopping mall finances.</p>
-                    <a href="https://github.com/VasudevAdhikari/shopping-mall-database" class="project-link"><i class="fas fa-link"></i> View Project</a>
-                </div>
-            </div>
-        </section>
-        <!-- Work Experience Section -->
-        <section class="experience-section animate-fadein" id="experience">
-            <h2><i class="fas fa-briefcase"></i> Work Experience</h2>
-            <div class="experience-list">
-                <div class="exp-card">
-                    <h3>Fundraiser for Sagaing Earthquake Recovery</h3>
-                    <span class="exp-date">Apr 2025</span>
-                    <p>Launched "C++ Basic to Intermediate" and "Python for Data Science" courses to raise funds.</p>
-                    <a href="#" class="exp-link" id="open-earthquake-lightbox"><i class="fas fa-link"></i> View Details</a>
-                </div>
-                <div class="exp-card">
-                    <h3>Launched "Basic to Advanced OOP with Java"</h3>
-                    <span class="exp-date">Oct 2024</span>
-                    <p>Published a comprehensive Java OOP course through MM Logic Gallery.</p>
-                    <a href="#" class="exp-link" id="open-java-lightbox"><i class="fas fa-link"></i> View Course</a>
-                </div>
-                <div class="exp-card">
-                    <h3>MM Logic Gallery (YouTube Channel)</h3>
-                    <span class="exp-date">Oct 2023 - Present</span>
-                    <p>Founder and content creator. Teach programming and computer science topics, handle all aspects
-                        from content to marketing.</p>
-                    <a href="#mm-logic-gallery" class="exp-link"><i class="fas fa-link"></i> Visit Section</a>
-                </div>
-                <div class="exp-card">
-                    <h3>UCSY Documentary Video</h3>
-                    <span class="exp-date">Aug 2023</span>
-                    <p>Script writer, director, and video editor for a documentary video for UCSY.</p>
-                    <a href="#ucsy-doc-video" class="exp-link"><i class="fas fa-link"></i> Watch Video</a>
-                </div>
-                <div class="exp-card">
-                    <h3>Volunteer Nepali Teacher</h3>
-                    <span class="exp-date">Summer 2023</span>
-                    <p>Taught Nepali language and literature to village students.</p>
-                    <a href="#" class="exp-link" id="open-volunteering-lightbox"><i class="fas fa-link"></i> View Details</a>
-                </div>
-            </div>
-        </section>
-        <!-- MM Logic Gallery Section -->
-        <section id="gallery" class="mm-logic-gallery-section animate-pop">
-            <h2><i class="fab fa-youtube"></i> MM Logic Gallery</h2>
-            <div class="gallery-videos">
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/tUs7By9xln4?si=a8AQJ0UMDJ09UA2k"
-                    title="YouTube video player" frameborder="0"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/6xLEpeyteCY?si=FwCPVIhDcroYCuw4"
-                    title="YouTube video player" frameborder="0"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <canvas class="field" aria-hidden="true" data-field></canvas>
+    <div class="atmosphere" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
 
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/LklxvzUN6A0?si=Gjst8ijVzKhlDdZ-"
-                    title="YouTube video player" frameborder="0"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <div class="cursor is-hidden" aria-hidden="true" data-cursor-root>
+      <div class="cursor__ring"></div>
+      <div class="cursor__dot"></div>
+      <div class="cursor__label" data-cursor-label></div>
+    </div>
+
+    <div class="progress" aria-hidden="true"><span data-progress></span></div>
+    <div class="header-bg" aria-hidden="true" data-header-bg></div>
+    <header class="header" data-header>
+      <a class="wordmark" href="#top" aria-label="Vasudev Adhikari, back to top"><span aria-hidden="true">&copy;</span> Vasudev Adhikari</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#about" data-nav="about"><span data-roll>About</span></a>
+        <a href="#interests" data-nav="interests"><span data-roll>Interests</span></a>
+        <a href="#work" data-nav="work"><span data-roll>Work</span></a>
+        <a href="#stack" data-nav="stack"><span data-roll>Stack</span></a>
+        <a href="#leadership" data-nav="leadership"><span data-roll>Leadership</span></a>
+        <a href="#contact" data-nav="contact"><span data-roll>Contact</span></a>
+      </nav>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle>
+        <span data-menu-label>Menu</span>
+      </button>
+    </header>
+
+    <div class="menu" id="menu" data-menu data-lenis-prevent hidden>
+      <nav class="menu__nav" aria-label="Mobile">
+        <a href="#about"><span>01</span>About</a>
+        <a href="#interests"><span>02</span>Interests</a>
+        <a href="#work"><span>03</span>Work</a>
+        <a href="#leadership"><span>04</span>Leadership</a>
+        <a href="#stack"><span>05</span>Stack</a>
+        <a href="#contact"><span>06</span>Contact</a>
+      </nav>
+      <div class="menu__foot">
+        <a class="menu__mail" href="mailto:artsvasudev@gmail.com">artsvasudev@gmail.com</a>
+        <p class="menu__links">
+          <a href="https://github.com/VasudevAdhikari" target="_blank" rel="me noopener">GitHub</a>
+          <a href="https://www.youtube.com/@mmlogicgallery" target="_blank" rel="me noopener">YouTube</a>
+          <a href="https://t.me/vasudevMoethiha" target="_blank" rel="me noopener">Telegram</a>
+        </p>
+      </div>
+    </div>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero" id="top" data-scene="halo">
+        <div class="hero__content wrap">
+          <div class="hero__id">
+            <h1 class="hero__name" aria-label="Moe Thiha (Vasudev Adhikari)">
+              <span class="hero__line" aria-hidden="true"><span class="hero__word" data-name>Moe Thiha</span></span>
+              <span class="hero__line" aria-hidden="true"><span class="hero__word" data-name>(Vasudev Adhikari)</span></span>
+              <span class="sr-only">Moe Thiha (Vasudev Adhikari)</span>
+            </h1>
+            <p class="hero__title" data-hero-in><span data-scramble>AI Systems Engineer</span></p>
+          </div>
+
+          <div class="hero__pitch" data-hero-in>
+            <p class="hero__intro">I train deep-learning models for NLP and computer vision, build advanced RAG systems and AI agents, and ship web and cross-platform apps with React Native.</p>
+            <a class="arrow-link" href="#work"><span data-roll>Explore selected projects</span><svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-d" /></svg></a>
+          </div>
+        </div>
+
+        <div class="hero__stage">
+          <figure class="portrait" data-portrait>
+            <div class="portrait__glow" aria-hidden="true"></div>
+            <div class="portrait__frame">
+              <img class="portrait__img" src="assets/img/portrait.webp" width="900" height="895" alt="Moe Thiha wearing glasses and a dark shirt, facing forward" fetchpriority="high" decoding="async" data-portrait-img />
             </div>
-            <a href="https://www.youtube.com/@mmlogicgallery" target="_blank" class="yt-link"><i
-                    class="fab fa-youtube"></i> Visit MM Logic Gallery</a>
-        </section>
-        <!-- UCSY Documentary Video Section -->
-        <section id="documentary" class="ucsy-doc-section animate-fadein">
-            <h2><i class="fas fa-film"></i> UCSY Documentary Video</h2>
-            <div class="doc-video-placeholder">
-                <iframe width="640" height="360" src="https://www.youtube.com/embed/yVaHA0G7YIs" title="University of Computer Studies Yangon: A Journey Through Departments and Extracurriculars" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <canvas class="portrait__lens" aria-hidden="true" data-portrait-canvas></canvas>
+            <div class="hud" aria-hidden="true" data-hud>
+              <span class="hud__c hud__c--tl"></span><span class="hud__c hud__c--tr"></span>
+              <span class="hud__c hud__c--bl"></span><span class="hud__c hud__c--br"></span>
+              <span class="hud__tag hud__tag--top">ID · Vasudev Adhikari</span>
+              <span class="hud__tag hud__tag--bottom"><i></i>Status · building</span>
             </div>
+          </figure>
+        </div>
+
+        <div class="marquee hero__marquee" aria-hidden="true" data-marquee>
+          <div class="marquee__row" data-marquee-row>
+            <div class="marquee__set">
+              <span class="marquee__word">Vasudev Adhikari</span>
+              <svg class="marquee__spark"><use href="assets/img/icons.svg#i-spark" /></svg>
+              <span class="marquee__word marquee__word--ghost">Vasudev Adhikari</span>
+              <svg class="marquee__spark"><use href="assets/img/icons.svg#i-spark" /></svg>
+            </div>
+          </div>
+        </div>
+
+        <a class="orb hero__orb" href="#contact" data-magnetic data-orb data-cursor="Say hi">
+          <span class="orb__fill" aria-hidden="true"></span>
+          <span class="orb__label">Let's talk</span>
+          <svg class="orb__ring" viewBox="0 0 200 200" aria-hidden="true">
+            <defs><path id="orb-path" d="M100 100 m-82 0 a82 82 0 1 1 164 0 a82 82 0 1 1 -164 0" /></defs>
+            <text><textPath href="#orb-path" textLength="508" lengthAdjust="spacing">artsvasudev@gmail.com · artsvasudev@gmail.com · </textPath></text>
+          </svg>
+        </a>
+
+        <div class="hero__foot wrap" data-hero-in>
+          <p class="hero__socials">
+            <a href="https://github.com/VasudevAdhikari" target="_blank" rel="me noopener"><span data-roll>GitHub</span></a>
+            <a href="https://www.youtube.com/@mmlogicgallery" target="_blank" rel="me noopener"><span data-roll>YouTube</span></a>
+            <a href="https://t.me/vasudevMoethiha" target="_blank" rel="me noopener"><span data-roll>Telegram</span></a>
+          </p>
+          <p class="clock">Yangon <time data-clock>--:--</time></p>
+        </div>
+      </section>
+
+      
+    <section class="section about" id="about" data-scene="terrain" aria-label="About me">
+      <div class="about-scroll" data-about-scroll>
+        <div class="about-story" data-about-story>
+          <div class="about-stage" aria-hidden="true">
+            <div class="about-tech-photo"><img src="assets/img/about.webp" alt="" decoding="async" /></div>
+            <div class="about-neon-title"><span class="about-neon-title__left">ABOUT</span><span class="about-neon-title__right">ME</span></div>
+          </div>
+          <div class="about-copy-stage">
+            <p class="label">About</p>
+            <p class="about-statement" data-about-count="22"><span class="about-word" data-about-word="0">I&#39;m</span> <span class="about-word" data-about-word="1">Moe</span> <span class="about-word" data-about-word="2">Thiha</span> <span class="about-word" data-about-word="3">(Vasudev</span> <span class="about-word" data-about-word="4">Adhikari),</span> <span class="about-word" data-about-word="5">an</span> <span class="about-word" data-about-word="6">AI</span> <span class="about-word" data-about-word="7">engineer</span> <span class="about-word" data-about-word="8">who</span> <span class="about-word" data-about-word="9">builds</span> <span class="about-word" data-about-word="10">models</span> <span class="about-word" data-about-word="11">from</span> <span class="about-word" data-about-word="12">scratch</span> <span class="about-word" data-about-word="13">and</span> <span class="about-word" data-about-word="14">turns</span> <span class="about-word" data-about-word="15">language,</span> <span class="about-word" data-about-word="16">vision,</span> <span class="about-word" data-about-word="17">and</span> <span class="about-word" data-about-word="18">retrieval</span> <span class="about-word" data-about-word="19">into</span> <span class="about-word" data-about-word="20">working</span> <span class="about-word" data-about-word="21">applications.</span></p>
+            <div class="about_copy"><p data-reveal>I study Knowledge Engineering at the University of Computer Studies Yangon. I train deep-learning models for natural language processing and computer vision, and build models from scratch when the problem calls for it. I also adapt existing models with machine-learning and heuristic methods.</p><p data-reveal>For AI applications, I build advanced retrieval-augmented generation systems and agents, then evaluate how they behave. I also develop websites and cross-platform apps with React Native, keeping the architecture tied to the people and workflows the product needs to serve.</p><p class="about__sign" data-reveal>Building from Yangon, Myanmar.</p></div>
+          </div>
+          <span class="about-scroll-cue" aria-hidden="true">SCROLL TO EXPLORE <i></i></span>
+        </div>
+      </div>
+      <div class="wrap about-details">
+        <section class="profile-block" id="languages" aria-labelledby="languages-title">
+          <header class="section-head">
+            <p class="label">Languages</p>
+            <h2 class="h2" id="languages-title" data-reveal>Language Proficiency</h2>
+          </header>
+          <div class="language-grid">
+            
+              <article class="language-card" data-reveal>
+                <div class="language-card__head"><h3>Burmese</h3><span>Native</span></div>
+                <div class="language-meter" role="img" aria-label="Burmese: Native">
+                  <span class="language-meter__fill" style="--level:1"></span>
+                </div>
+              </article>
+              <article class="language-card" data-reveal>
+                <div class="language-card__head"><h3>English</h3><span>Upper Intermediate</span></div>
+                <div class="language-meter" role="img" aria-label="English: Upper Intermediate">
+                  <span class="language-meter__fill" style="--level:0.76"></span>
+                </div>
+              </article>
+              <article class="language-card" data-reveal>
+                <div class="language-card__head"><h3>Hindi</h3><span>Fluent</span></div>
+                <div class="language-meter" role="img" aria-label="Hindi: Fluent">
+                  <span class="language-meter__fill" style="--level:0.9"></span>
+                </div>
+              </article>
+              <article class="language-card" data-reveal>
+                <div class="language-card__head"><h3>Nepali</h3><span>Native</span></div>
+                <div class="language-meter" role="img" aria-label="Nepali: Native">
+                  <span class="language-meter__fill" style="--level:1"></span>
+                </div>
+              </article>
+          </div>
         </section>
-        <!-- Education Section -->
-        <section id="education" class="education-section animate-slidein">
-            <h2><i class="fas fa-graduation-cap"></i> Education</h2>
-            <ul class="education-list">
-                <li>
-                    <span class="edu-date">2022 - Present</span>
-                    <span class="edu-detail">Bachelor of Science (Knowledge Engineering), University of Computer Studies Yangon (UCSY)</span>
-                </li>
-                <li>
-                    <span class="edu-date">2022</span>
-                    <span class="edu-detail">Matriculation Exam Pass, Pyin Oo Lwin</span>
-                </li>
-            </ul>
+        <section class="profile-block education-block" id="education" aria-labelledby="education-title">
+          <header class="section-head">
+            <!-- <p class="label">Education</p> -->
+            <h2 class="h2" id="education-title" data-reveal>Academic Background</h2>
+          </header>
+          <div class="education-list">
+            
+              <article class="education-item" data-reveal>
+                <span class="education-item__index">01</span>
+                <div><p class="education-item__date">2010 – June 2022</p><h3>Matriculation</h3><p>Passed the matriculation examination in June 2022 with six subject distinctions.</p></div>
+              </article>
+              <article class="education-item" data-reveal>
+                <span class="education-item__index">02</span>
+                <div><p class="education-item__date">2022 – Present</p><h3>Knowledge Engineering</h3><p>Studying at the University of Computer Studies Yangon (UCSY).</p></div>
+              </article>
+          </div>
         </section>
+      </div>
+    </section>
+
+      
+    <section class="section build interest-section" id="interests" data-scene="terrain" aria-labelledby="interests-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="label">Interests</p>
+          <h2 id="interests-title" class="h2" data-reveal>Five Things That Excite Me.</h2>
+          <p class="section-head__aside" data-reveal>Five things I keep coming back to, from model weights to working products.</p>
+        </header>
+        <div class="interest-list">
+          
+            <article class="interest-item" data-reveal>
+              <span class="interest-item__index">01</span>
+              <h3>Model Building</h3>
+              <p>I train models from scratch and adapt existing ones. Heuristics, machine learning, deep learning, NLP, and computer vision all have a place when they fit the problem.</p>
+              <!-- <span class="interest-item__mark" aria-hidden="true">↗</span> -->
+            </article>
+            <article class="interest-item" data-reveal>
+              <span class="interest-item__index">02</span>
+              <h3>AI Implementation</h3>
+              <p>I build user-facing systems with existing AI and language models: advanced RAG, agents, retrieval workflows, and evaluations that make outputs easier to trust.</p>
+              <!-- <span class="interest-item__mark" aria-hidden="true">↗</span> -->
+            </article>
+            <article class="interest-item" data-reveal>
+              <span class="interest-item__index">03</span>
+              <h3>System Architecture</h3>
+              <p>I start with a business problem, map roles and constraints, and design the services and data flows before implementation.</p>
+              <!-- <span class="interest-item__mark" aria-hidden="true">↗</span> -->
+            </article>
+            <article class="interest-item" data-reveal>
+              <span class="interest-item__index">04</span>
+              <h3>Development</h3>
+              <p>I build websites and cross-platform applications, including React Native products that share a single product experience across devices.</p>
+              <!-- <span class="interest-item__mark" aria-hidden="true">↗</span> -->
+            </article>
+            <article class="interest-item" data-reveal>
+              <span class="interest-item__index">05</span>
+              <h3>Agentic Coding</h3>
+              <p>I&#39;m still building experience with agentic coding. I want to learn the methods behind it and become thoughtful about when to trust and guide an agent.</p>
+              <!-- <span class="interest-item__mark" aria-hidden="true">↗</span> -->
+            </article>
+        </div>
+      </div>
+    </section>
+
+      <!-- Work -->
+      <section class="section work" id="work" data-scene="deep" aria-labelledby="work-title">
+        <div class="wrap">
+          <header class="section-head">
+            <p class="label">Selected work</p>
+            <h2 id="work-title" class="h2" data-split>Selected projects.</h2>
+            <p class="section-head__aside" data-reveal>Models, platforms, and products built to solve a real problem.</p>
+          </header>
+
+          <div class="projects" data-projects>
+            <article class="project" style="--accent: #57d6b5" data-project>
+              <div class="project__media">
+                <a class="shot" href="#egils-case" data-cursor="Explore case study" data-cursor-mode="media" aria-label="Explore case study: EGILS" data-shot>
+                  <img class="is-active" src="assets/work/egils1.jpg" width="1280" height="942" loading="lazy" alt="First-prize certificate for EGILS at the UCSY Product Show and Job Fair 2026" />
+                  <img src="assets/work/egils2.jpg" width="1280" height="960" loading="lazy" alt="The EGILS project team at the UCSY Product Show and Job Fair" />
+                </a>
+                <div class="shot__bar">
+                  <span class="shot__url">6 connected repositories · private for now</span>
+                  <span class="shot__views" role="group" aria-label="EGILS preview"><button type="button" aria-pressed="true" data-view="0">Award</button><button type="button" aria-pressed="false" data-view="1">Team</button></span>
+                </div>
+              </div>
+              <div class="project__body">
+                <div class="project__head">
+                  <span class="project__no">01</span>
+                  <h3 class="project__title" data-split>EGILS</h3>
+                </div>
+                <div class="project__text">
+                  <p class="project__tag">Grounded AI inside a connected learning platform.</p>
+                  <p class="project__desc">A distributed web and mobile learning platform joining course delivery, grounded AI, governance, signatures, identity checks, certificates, and financial workflows for institutions.</p>
+                </div>
+                <div class="project__side">
+                  <p class="project__stack">FastAPI / React / React Native / PostgreSQL / LangGraph / Docker</p>
+                  <p class="project__note">Sept 2026 · Winner, UCSY Product Show &amp; Job Fair · Gen AI Engineer &amp; Full-Stack</p>
+                  <p class="project__links">
+                    <a class="arrow-link arrow-link--accent" href="#egils-case"><span data-roll>Case study</span><svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-ur" /></svg></a>
+                    <a class="arrow-link" href="https://github.com/VasudevAdhikari/EGILS-infra" target="_blank" rel="noopener"><span data-roll>Infrastructure</span><svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-ur" /></svg></a>
+                    <a class="arrow-link" href="https://github.com/VasudevAdhikari/EGILS-api" target="_blank" rel="noopener"><span data-roll>API</span><svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-ur" /></svg></a>
+                    <a class="arrow-link" href="https://github.com/VasudevAdhikari/EGILS-mobile" target="_blank" rel="noopener"><span data-roll>Mobile</span><svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-ur" /></svg></a>
+                    <a class="arrow-link" href="https://github.com/VasudevAdhikari/EGILS-web" target="_blank" rel="noopener"><span data-roll>Web</span><svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-ur" /></svg></a>
+                    <a class="arrow-link" href="https://github.com/VasudevAdhikari/EGILS-ai" target="_blank" rel="noopener"><span data-roll>AI</span><svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-ur" /></svg></a>
+                    <a class="arrow-link" href="https://github.com/VasudevAdhikari/EGILS-mock-bank" target="_blank" rel="noopener"><span data-roll>Mock bank</span><svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-ur" /></svg></a>
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="project" style="--accent: #a68cff" data-project>
+              <div class="project__media">
+                <a class="shot" href="assets/work/SystemArchitectureAndWorkflow.pdf" data-cursor="View architecture" data-cursor-mode="media" aria-label="View architecture: Burmese Adapter" data-shot>
+                  <img class="is-active" src="assets/work/real-distillation-architecture.jpg" width="2193" height="2154" loading="lazy" alt="Model architecture for the Burmese LaBSE-to-CLIP adapter" />
+                </a>
+                <div class="shot__bar">
+                  <span class="shot__url">LaBSE → adapter → frozen SD 1.5</span>
+                </div>
+              </div>
+              <div class="project__body">
+                <div class="project__head">
+                  <span class="project__no">02</span>
+                  <h3 class="project__title" data-split>Burmese Adapter</h3>
+                </div>
+                <div class="project__text">
+                  <p class="project__tag">Burmese prompts for image generation.</p>
+                  <p class="project__desc">A 20.75M-parameter LaBSE-to-CLIP adapter that enables native Burmese text prompts with frozen Stable Diffusion 1.5. I trained a compact bridge between language and image-generation representations.</p>
+                </div>
+                <div class="project__side">
+                  <p class="project__stack">PyTorch / LaBSE / CLIP / Stable Diffusion / Hugging Face</p>
+                  <p class="project__note">Sept 2026 · Machine Learning Engineer</p>
+                  <p class="project__links">
+                    <a class="arrow-link arrow-link--accent" href="assets/work/SystemArchitectureAndWorkflow.pdf"><span data-roll>Workflow architecture (PDF)</span><svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-ur" /></svg></a>
+                    <a class="arrow-link" href="assets/work/ProposedSolution.pdf"><span data-roll>Proposed solution (PDF)</span><svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-ur" /></svg></a>
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="project" style="--accent: #57d6b5" data-project>
+              <div class="project__media">
+                <a class="shot" href="https://github.com/VasudevAdhikari/ums" target="_blank" rel="noopener" data-cursor="View source" data-cursor-mode="media" aria-label="View source: University Management System" data-shot>
+                  <img class="is-active" src="assets/work/ums1.jpg" width="960" height="1280" loading="lazy" alt="Moe Thiha presenting the University Management System at UCSY" />
+                  <img src="assets/work/ums2.jpg" width="960" height="1280" loading="lazy" alt="Second-prize certificate for the University Management System at UCSY 2025" />
+                </a>
+                <div class="shot__bar">
+                  <span class="shot__url">github.com/VasudevAdhikari/ums</span>
+                  <span class="shot__views" role="group" aria-label="University Management System preview"><button type="button" aria-pressed="true" data-view="0">Project</button><button type="button" aria-pressed="false" data-view="1">Award</button></span>
+                </div>
+              </div>
+              <div class="project__body">
+                <div class="project__head">
+                  <span class="project__no">03</span>
+                  <h3 class="project__title" data-split>University Management System</h3>
+                </div>
+                <div class="project__text">
+                  <p class="project__tag">University work, in one place.</p>
+                  <p class="project__desc">A secure, scalable web platform for centralized administration, course management, and enhanced collaboration between executives, instructors, and students.</p>
+                  <ul class="project-keywords" aria-label="University Management System features"><li>Courses</li><li>Instructors</li><li>Students</li><li>Batches</li><li>Semesters</li><li>Dashboard</li><li>Analytics</li><li>Results</li><li>Assignments</li><li>Enrollments</li></ul>
+                </div>
+                <div class="project__side">
+                  <p class="project__stack">Django / JavaScript / HTML / CSS</p>
+                  <p class="project__note">Aug 2025 · First Runner-Up, UCSY Product Show &amp; Job Fair</p>
+                  <p class="project__links">
+                    <a class="arrow-link arrow-link--accent" href="https://github.com/VasudevAdhikari/ums" target="_blank" rel="noopener"><span data-roll>Source</span><svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-ur" /></svg></a>
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="project" style="--accent: #ffa078" data-project>
+              <div class="project__media">
+                <a class="shot" href="https://github.com/VasudevAdhikari/panmyodaw" target="_blank" rel="noopener" data-cursor="View source" data-cursor-mode="media" aria-label="View source: Pan Myo Daw" data-shot>
+                  <img class="is-active" src="assets/work/panmyodaw.svg" width="1600" height="900" loading="lazy" alt="A yogurt shop order flow with product cards and a simple order summary" />
+                </a>
+                <div class="shot__bar">
+                  <span class="shot__url">github.com/VasudevAdhikari/panmyodaw</span>
+                </div>
+              </div>
+              <div class="project__body">
+                <div class="project__head">
+                  <span class="project__no">04</span>
+                  <h3 class="project__title" data-split>Pan Myo Daw</h3>
+                </div>
+                <div class="project__text">
+                  <p class="project__tag">A web platform for a yogurt business.</p>
+                  <p class="project__desc">Panmyodaw Yogurt is a web-based application for managing a yogurt business. It gives customers, admins, and employees dedicated tools for orders, product listings, and user management.</p>
+                </div>
+                <div class="project__side">
+                  <p class="project__stack">Java / HTML / CSS</p>
+                  <p class="project__links">
+                    <a class="arrow-link arrow-link--accent" href="https://github.com/VasudevAdhikari/panmyodaw" target="_blank" rel="noopener"><span data-roll>Source</span><svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-ur" /></svg></a>
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+
+    <section class="egils-case" id="egils-case" aria-labelledby="egils-title">
+      <header class="egils-case__head">
+        <div><p class="label">Featured case study · September 2026</p><h3 id="egils-title">EGILS</h3><p class="egils-case__subtitle">A distributed learning system for web and mobile.</p></div>
+        <p class="egils-case__role">Gen AI Engineer<br />&amp; Full-Stack</p>
+      </header>
+      <p class="egils-case__summary" data-reveal>EGILS connects course delivery, grounded AI, governance, identity, certificates, and financial workflows in one modular platform. Students, mentors, organizations, academic managers, financial managers, and system orchestrators work through coordinated applications.</p>
+      <div class="memory-gallery egils-gallery" aria-label="EGILS award and team photos">
+        
+          <figure class="memory-frame" data-reveal style="--frame-index:0">
+            <img src="assets/work/egils1.jpg" alt="First-prize certificate for EGILS at the UCSY Product Show and Job Fair 2026" loading="lazy" decoding="async" />
+            <figcaption>Award</figcaption>
+          </figure>
+          <figure class="memory-frame" data-reveal style="--frame-index:1">
+            <img src="assets/work/egils2.jpg" alt="The EGILS project team at the UCSY Product Show and Job Fair" loading="lazy" decoding="async" />
+            <figcaption>Team</figcaption>
+          </figure>
+      </div>
+      <section class="case-subsection" aria-labelledby="egils-repos">
+        <h4 id="egils-repos">Six connected repositories</h4>
+        <div class="repo-cards">
+          <a class="repo-card" href="https://github.com/VasudevAdhikari/EGILS-infra" target="_blank" rel="noopener noreferrer">EGILS-infra — Docker Compose and shared infrastructure.</a>
+        
+          <a class="repo-card" href="https://github.com/VasudevAdhikari/EGILS-api" target="_blank" rel="noopener noreferrer">EGILS-api — FastAPI services and the PostgreSQL system of record.</a>
+        
+          <a class="repo-card" href="https://github.com/VasudevAdhikari/EGILS-mobile" target="_blank" rel="noopener noreferrer">EGILS-mobile — React Native and Expo learning app.</a>
+        
+          <a class="repo-card" href="https://github.com/VasudevAdhikari/EGILS-web" target="_blank" rel="noopener noreferrer">EGILS-web — React portals for learners, mentors, and administrators.</a>
+        
+          <a class="repo-card" href="https://github.com/VasudevAdhikari/EGILS-ai" target="_blank" rel="noopener noreferrer">EGILS-ai — Grounded retrieval, generation, quizzes, and examinations.</a>
+        
+          <a class="repo-card" href="https://github.com/VasudevAdhikari/EGILS-mock-bank" target="_blank" rel="noopener noreferrer">EGILS-mock-bank — Development banking and transfer workflows.</a>
+        </div>
+      </section>
+      <section class="case-subsection" aria-labelledby="egils-architecture">
+        <h4 id="egils-architecture">Architecture &amp; capabilities</h4>
+        <div class="capability-grid">
+          <article class="capability-card" data-reveal><span>01</span><p>The root EGILS-infra repository coordinates the services through Docker Compose, a shared network, and PostgreSQL with pgvector.</p></article>
+          <article class="capability-card" data-reveal><span>02</span><p>The React 18 web app provides role-based course discovery, enrollment, proposals, organization management, analytics, assessments, certificates, AI chat, and live sessions, using React Router, TanStack Query/Table, Tailwind, i18next, charts, Framer Motion, Socket.io, ZegoCloud, and React Flow.</p></article>
+          <article class="capability-card" data-reveal><span>03</span><p>The React Native and Expo app brings course browsing, lessons, quizzes, assignments, AI chat, certificates, banking, notifications, and profiles to mobile, with React Navigation, secure storage, Expo media tools, Reanimated, WebView, Socket.io, and TanStack Query.</p></article>
+          <article class="capability-card" data-reveal><span>04</span><p>FastAPI services use SQLModel, SQLAlchemy, Pydantic, PostgreSQL, pgvector, and Alembic to manage users, organizations, courses, assessments, enrollments, certificates, wallets, transactions, chat, notifications, and identity data.</p></article>
+          <article class="capability-card" data-reveal><span>05</span><p>Authentication supports passwords, OTP, JWT sessions, HTTP-only cookies on web, bearer tokens on mobile, account recovery, and facial verification for sensitive flows; REST APIs and WebSockets carry application and live-session updates.</p></article>
+          <article class="capability-card" data-reveal><span>06</span><p>The AI service uses LangGraph, LangChain, Gemini or Groq, Transformers, Sentence Transformers, and PyTorch. It enhances queries, retrieves course documents and transcripts with embeddings and maximum marginal relevance, compresses context, references source lessons, uses conversation history, and returns grounded responses that can stream over server-sent events.</p></article>
+          <article class="capability-card" data-reveal><span>07</span><p>AI workflows also generate quizzes and certificate exams, track resource use, and maintain communication preferences and conversational memories.</p></article>
+          <article class="capability-card" data-reveal><span>08</span><p>The browser creates ECDSA P-256 signing keys with Web Crypto; private keys stay in IndexedDB on the user&#39;s device, while the backend verifies SHA-256 signatures, canonicalized payloads, signer eligibility, and a 15-minute replay window. Key replacement and recovery are governed workflows.</p></article>
+          <article class="capability-card" data-reveal><span>09</span><p>Facial verification combines InsightFace embeddings with MediaPipe and OpenCV pose checks during a randomized challenge, then issues a short-lived verification token for login or sensitive actions.</p></article>
+          <article class="capability-card" data-reveal><span>010</span><p>Course proposals coordinate ownership, revenue shares, resource budgets, organizations, departments, mentor stakeholders, and academic approvals. Approved certificates are generated as PDFs with QR verification and a SHA-256-derived identifier.</p></article>
+          <article class="capability-card" data-reveal><span>011</span><p>Wallets track balances, course payments, refunds, payouts, and mentor or organization shares. EGILS-mock-bank provides development accounts and transfer flows; it is an integration boundary for a production banking or payment provider.</p></article>
+          <article class="capability-card" data-reveal><span>012</span><p>Live lessons combine a video provider with WebSockets, Socket.io, scheduled attendance, and public joining windows; YouTube APIs, transcript extraction, email, and media storage support course delivery.</p></article>
+          <article class="capability-card" data-reveal><span>013</span><p>The modular repositories can be developed and replaced independently, with Dockerized local infrastructure and GitHub-based CI/CD for build, test, integration, and end-to-end workflows.</p></article></div>
+      </section>
+      <section class="case-subsection" aria-labelledby="egils-ai">
+        <h4 id="egils-ai">Grounded AI workflow</h4>
+        <ol class="pipeline-list"><li data-reveal>Query enhancement and semantic variations</li><li data-reveal>Embedding retrieval with maximum marginal relevance</li><li data-reveal>Context compression and source-lesson references</li><li data-reveal>Conversation history and guarded database access</li><li data-reveal>Grounded responses streamed to client applications</li><li data-reveal>Quiz and certificate-exam generation</li><li data-reveal>Usage tracking, preference signals, and memory</li></ol>
+      </section>
+      <div class="case-columns">
+        <section class="case-subsection" aria-labelledby="egils-keywords">
+          <h4 id="egils-keywords">Technical keywords</h4>
+          <ul class="chip-list"><li>Retrieval-Augmented Generation</li><li>LangGraph AI Workflows</li><li>Facial Recognition and Liveness Detection</li><li>ECDSA P-256 Digital Signatures</li><li>FastAPI Microservices Architecture</li><li>PostgreSQL and pgvector</li><li>React and React Native/Expo</li><li>JWT Authentication and Two-Factor Security</li><li>Dockerized Distributed Systems</li><li>AI-Powered EdTech Financial Orchestration</li></ul>
+        </section>
+        <section class="case-subsection" aria-labelledby="egils-outcomes">
+          <h4 id="egils-outcomes">What it is built to enable</h4>
+          <ul class="chip-list chip-list--quiet"><li>Trusted</li><li>Secure</li><li>Accurate</li><li>Personalized</li><li>Scalable</li><li>Profitable</li><li>Transparent</li><li>Efficient</li><li>Governed</li><li>Institution-Controlled</li><li>Confidence</li><li>Knowledge</li><li>Security</li><li>Identity</li><li>Integrity</li><li>Certificates</li><li>Revenue</li><li>Governance</li><li>Accessibility</li><li>Scalability</li></ul>
+        </section>
+      </div>
+    </section>
+
+          <div class="archive" data-archive>
+            <div class="archive__head">
+              <div>
+                <h3 class="sub-head" data-reveal>Public repositories</h3>
+                <p class="archive__note" data-reveal>
+                  <span class="live__dot" aria-hidden="true"></span>
+                  <span data-archive-status>A hand-picked set of public repositories. Private EGILS source links are listed with that project.</span>
+                </p>
+              </div>
+              <div class="archive__tools" data-reveal>
+                <label class="search">
+                  <svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-search" /></svg>
+                  <span class="sr-only">Filter repositories</span>
+                  <input type="search" placeholder="Filter repositories" autocomplete="off" data-archive-search />
+                </label>
+                <div class="filters" role="group" aria-label="Filter by language" data-archive-filters></div>
+              </div>
+            </div>
+            <ol class="repos" data-archive-list aria-live="polite">
+              <noscript>
+                <li class="repo"><a href="https://github.com/VasudevAdhikari?tab=repositories">Browse all public repositories on GitHub</a></li>
+              </noscript>
+            </ol>
+            <div class="archive__foot">
+              <button class="arrow-link" type="button" data-archive-more hidden>Show all repositories</button>
+              <a class="arrow-link" href="https://github.com/VasudevAdhikari?tab=repositories" target="_blank" rel="noopener"><span data-roll>Open my GitHub</span><svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-ur" /></svg></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Crossing tape bands -->
+      <div class="bands" aria-hidden="true">
+        <div class="band band--dark" data-marquee data-direction="-1">
+          <div class="marquee__row" data-marquee-row>
+            <div class="marquee__set"><span>Driven by curiosity</span><svg class="band__spark"><use href="assets/img/icons.svg#i-spark" /></svg><span>Continuous improvement</span><svg class="band__spark"><use href="assets/img/icons.svg#i-spark" /></svg><span>Commitment to lifelong learning</span><svg class="band__spark"><use href="assets/img/icons.svg#i-spark" /></svg><span>Driven by curiosity</span><svg class="band__spark"><use href="assets/img/icons.svg#i-spark" /></svg></div>
+          </div>
+        </div>
+        <div class="band band--ember" data-marquee data-direction="1">
+          <div class="marquee__row" data-marquee-row>
+            <div class="marquee__set"><span>Continuous improvement</span><svg class="band__spark"><use href="assets/img/icons.svg#i-spark" /></svg><span>Commitment to lifelong learning</span><svg class="band__spark"><use href="assets/img/icons.svg#i-spark" /></svg><span>Driven by curiosity</span><svg class="band__spark"><use href="assets/img/icons.svg#i-spark" /></svg><span>Continuous improvement</span><svg class="band__spark"><use href="assets/img/icons.svg#i-spark" /></svg></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stack: ball pit -->
+      <section class="section pit-section" id="stack" data-scene="terrain" aria-labelledby="stack-title">
+        <div class="wrap">
+          <header class="section-head">
+            <p class="label">Stack</p>
+            <h2 id="stack-title" class="h2" data-split>Ball knowledge.</h2>
+            <p class="section-head__aside" data-reveal>The languages, frameworks, and methods in my current rotation.</p>
+          </header>
+
+          <div class="pit" data-pit>
+            <canvas class="pit__canvas" aria-hidden="true" data-pit-canvas></canvas>
+            <p class="pit__hint" aria-hidden="true"><span>Drag</span> and throw</p>
+          </div>
+
+          <dl class="toolbox">
+            <div data-reveal><dt>Languages</dt><dd>C++, Java, Python, JavaScript, Kotlin</dd></div>
+            <div data-reveal><dt>Web and apps</dt><dd>HTML, CSS, React, React Native, Android, Jetpack Compose</dd></div>
+            <div data-reveal><dt>Backend and data</dt><dd>FastAPI, Django, JavaEE, PostgreSQL, MySQL, SQLite, Room DB</dd></div>
+            <div data-reveal><dt>AI and data</dt><dd>Machine learning, Deep learning, NLP, Computer vision, Data modeling, PyTorch, Scikit-learn, Hugging Face, RAG, AI Evals</dd></div>
+            <div data-reveal><dt>Tools and workflows</dt><dd>Docker, Git, GitHub, Gemini API, LangChain, LangGraph, Fine-tuning, Gradio, pandas, NumPy, Claude, Copilot</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- Process -->
+      <section class="section process" id="process" data-scene="terrain" aria-labelledby="process-title">
+        <div class="wrap">
+          <header class="section-head">
+            <p class="label">How it goes</p>
+            <h2 id="process-title" class="h2" data-split>Understand it. Build it. Improve it.</h2>
+          </header>
+          <ol class="steps" data-steps>
+            <li class="step">
+              <span class="step__node" aria-hidden="true"></span>
+              <p class="step__no">01</p>
+              <h3 class="step__title">Start with the workflow</h3>
+              <p>We get clear on who needs the product and the job it should make easier.</p>
+            </li>
+            <li class="step">
+              <span class="step__node" aria-hidden="true"></span>
+              <p class="step__no">02</p>
+              <h3 class="step__title">Build the useful slice</h3>
+              <p>I map the core flow and make a working version early, so the important choices can be tested in practice.</p>
+            </li>
+            <li class="step">
+              <span class="step__node" aria-hidden="true"></span>
+              <p class="step__no">03</p>
+              <h3 class="step__title">Ship and improve</h3>
+              <p>I tighten the rough edges, explain the trade-offs, and leave the next step clear.</p>
+            </li>
+            <span class="steps__rail" aria-hidden="true"><span data-steps-fill></span></span>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Contact -->
+
+    <section class="section leadership-section" id="leadership" data-scene="deep" aria-labelledby="leadership-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="label">Leadership &amp; Activities</p>
+          <h2 class="h2" id="leadership-title" data-reveal>Building with people, sharing what I learn.</h2>
+          <p class="section-head__aside" data-reveal>Competitions, teaching, storytelling, and service beyond the screen.</p>
+        </header>
+        <div class="leadership-list">
+          
+            <article class="leadership-item" data-reveal>
+              <div class="leadership-item__meta"><span>01</span><time>September 2026</time></div>
+              <div class="leadership-item__content">
+                <h3>Second Runner-Up · FITP Web Development Competition</h3><p>Earned second runner-up at the Future IT Professionals Web Development Competition 2026 at Kanaung Hub, MICT Park.</p>
+                <div class="memory-gallery leadership-gallery leadership-gallery--single">
+                  <figure class="memory-frame" data-reveal style="--frame-index:0"><img src="assets/work/fitp1.JPG" alt="Moe Thiha at the FITP Web Development Competition 2026" loading="lazy" decoding="async" /><figcaption>Competition memory</figcaption></figure></div>
+                
+              </div>
+            </article>
+            <article class="leadership-item" data-reveal>
+              <div class="leadership-item__meta"><span>02</span><time>Oct 2023 – Present</time></div>
+              <div class="leadership-item__content">
+                <h3>Founder &amp; Instructor · MM Logic Gallery</h3><p>Created and delivered programming education content in C++, Python, and software engineering topics.</p>
+                <div class="video-album" aria-label="MM Logic Gallery video collection">
+                  <figure class="video-album__item"><div class="video-album__frame"><iframe src="https://www.youtube-nocookie.com/embed/6xLEpeyteCY" title="C++ lesson from MM Logic Gallery" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><figcaption>C++</figcaption></figure>
+                  <figure class="video-album__item"><div class="video-album__frame"><iframe src="https://www.youtube-nocookie.com/embed/tUs7By9xln4" title="Programming lesson from MM Logic Gallery" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><figcaption>Programming</figcaption></figure>
+                  <figure class="video-album__item"><div class="video-album__frame"><iframe src="https://www.youtube-nocookie.com/embed/IFVzEW9AnJ4" title="Software lesson from MM Logic Gallery" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><figcaption>Software</figcaption></figure>
+                  <figure class="video-album__item"><div class="video-album__frame"><iframe src="https://www.youtube-nocookie.com/embed/LklxvzUN6A0" title="Programming lesson from MM Logic Gallery" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><figcaption>Programming</figcaption></figure>
+                </div>
+                <div class="activity-links"><a class="arrow-link arrow-link--accent" href="https://www.youtube.com/@mmlogicgallery" target="_blank" rel="noopener noreferrer">Visit MM Logic Gallery</a></div>
+              </div>
+            </article>
+            <article class="leadership-item" data-reveal>
+              <div class="leadership-item__meta"><span>03</span><time>Oct 2024</time></div>
+              <div class="leadership-item__content">
+                <h3>Basic to Advanced OOP with Java</h3><p>Published a step-by-step Java course that takes learners from first principles through object-oriented programming.</p>
+                
+                
+              </div>
+            </article>
+            <article class="leadership-item" data-reveal>
+              <div class="leadership-item__meta"><span>04</span><time>Jan 2023 – 2026</time></div>
+              <div class="leadership-item__content">
+                <h3>Play Writer &amp; Technical Lead · UCSY Fresher Welcome</h3>
+                <p>For the 2023 welcome play, I wrote and directed the production and led casting, acting preparation, sound design, lighting, and the live background score. In 2024–2026, I supervised junior-led plays and led technical production and background music.</p>
+              </div>
+            </article>
+            <article class="leadership-item" data-reveal>
+              <div class="leadership-item__meta"><span>05</span><time>Aug 2023</time></div>
+              <div class="leadership-item__content">
+                <h3>UCSY Documentary Video</h3><p>Scriptwriter, director, and video editor for a documentary about the University of Computer Studies Yangon.</p>
+                
+                <div class="activity-video">
+                  <iframe src="https://www.youtube-nocookie.com/embed/yVaHA0G7YIs" title="UCSY documentary" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                <div class="activity-links"><a class="arrow-link arrow-link--accent" href="https://youtu.be/yVaHA0G7YIs?si=yVi2U_mLZvSUB-xN" target="_blank" rel="noopener noreferrer">Watch documentary</a></div>
+              </div>
+            </article>
+            <article class="leadership-item" data-reveal>
+              <div class="leadership-item__meta"><span>06</span><time>Summer 2023</time></div>
+              <div class="leadership-item__content">
+                <h3>Volunteer Nepali Teacher</h3><p>Taught Nepali language and literature to around 50 students at a summer school in Pyin Oo Lwin, Myanmar, covering stories, poems, grammar, and culture.</p>
+                
+                
+              </div>
+            </article>
+        </div>
+      </div>
+    </section>
+
+      <section class="section contact" id="contact" data-scene="vortex" aria-labelledby="contact-title">
+        <div class="wrap">
+          <div class="contact__head">
+            <p class="label label--ember">Contact</p>
+            <h2 id="contact-title" class="contact__title" data-split>Let's talk<span class="is-ember">.</span></h2>
+            <p class="contact__lede" data-reveal>Building an AI, education, or full-stack project? Send me the idea, even if it's still rough. I'll reply by email.</p>
+          </div>
+
+          <div class="contact__mail" data-reveal>
+            <a class="mail-link" href="mailto:artsvasudev@gmail.com?subject=Hey%20Moe" data-cursor="Write">
+              <span class="mail-link__text">artsvasudev@gmail.com</span>
+            </a>
+            <div class="contact__actions">
+              <a class="orb orb--sm" href="mailto:artsvasudev@gmail.com?subject=Hey%20Moe" data-magnetic data-cursor="Write">
+                <span class="orb__fill" aria-hidden="true"></span>
+                <span class="orb__label">Email me</span>
+              </a>
+              <button class="copy-btn" type="button" data-copy="artsvasudev@gmail.com">
+                <svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-copy" /></svg>
+                <span data-copy-label>Copy address</span>
+              </button>
+            </div>
+          </div>
+
+          <ul class="channels" aria-label="Other ways to reach me">
+            <li data-reveal><a class="channel" href="https://github.com/VasudevAdhikari" target="_blank" rel="me noopener" style="--brand: #f0f3fa"><svg class="icon channel__icon" aria-hidden="true"><use href="assets/img/icons.svg#i-github" /></svg><span class="channel__name">GitHub</span><span class="channel__handle">@VasudevAdhikari</span><svg class="icon channel__go" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-ur" /></svg></a></li>
+            <li data-reveal><a class="channel" href="https://www.youtube.com/@mmlogicgallery" target="_blank" rel="me noopener" style="--brand: #ff3b3b"><svg class="icon channel__icon" aria-hidden="true"><use href="assets/img/icons.svg#i-youtube" /></svg><span class="channel__name">YouTube</span><span class="channel__handle">@mmlogicgallery</span><svg class="icon channel__go" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-ur" /></svg></a></li>
+            <li data-reveal><a class="channel" href="https://t.me/vasudevMoethiha" target="_blank" rel="me noopener" style="--brand: #3fb0ff"><svg class="icon channel__icon" aria-hidden="true"><use href="assets/img/icons.svg#i-telegram" /></svg><span class="channel__name">Telegram</span><span class="channel__handle">@vasudevMoethiha</span><svg class="icon channel__go" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-ur" /></svg></a></li>
+            <li data-reveal><a class="channel" href="https://www.kaggle.com/vasudevadkarts" target="_blank" rel="me noopener" style="--brand: #20beff"><span class="channel__icon channel__icon--kaggle" aria-hidden="true">K</span><span class="channel__name">Kaggle</span><span class="channel__handle">@vasudevadkarts</span><svg class="icon channel__go" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-ur" /></svg></a></li>
+          </ul>
+        </div>
+      </section>
     </main>
-    <!-- Footer -->
-    <footer>
-        <span>&copy; 2024 Moe Thiha (Vasudev Adhikari). All rights reserved.</span>
+
+    <footer class="footer">
+      <div class="wrap">
+        <a class="footer__word" href="#top" aria-label="Back to top" data-footer-word>
+          <span aria-hidden="true">Vasudev Adhikari</span>
+        </a>
+        <div class="footer__row">
+          <p>&copy; <span data-year>2026</span> Moe Thiha. AI Systems Engineer.</p>
+          <nav class="footer__nav" aria-label="Footer">
+            <a href="#about">About</a><a href="#work">Work</a><a href="#stack">Stack</a><a href="#contact">Contact</a>
+          </nav>
+          <a class="footer__top" href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-up" /></svg></a>
+        </div>
+      </div>
     </footer>
-    <!-- Lightbox Modal for Profile Images -->
-    <div id="lightbox-modal" class="lightbox-modal">
-        <span class="lightbox-close" id="lightbox-close">&times;</span>
-        <img class="lightbox-img" id="lightbox-img" src="" alt="Profile Image">
-        <button class="lightbox-nav lightbox-prev" id="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
-        <button class="lightbox-nav lightbox-next" id="lightbox-next"><i class="fas fa-chevron-right"></i></button>
-    </div>
 
-    <div id="volunteering-lightbox" class="lightbox-modal">
-        <span class="lightbox-close" id="volunteering-lightbox-close">×</span>
-        <div class="lightbox-content">
-            <h3>Volunteer Nepali Teacher - Summer 2023</h3> <p>In the summer of 2023, I spent two months volunteering at a school in Pyin Oo Lwin, Myanmar. I taught the Nepali language and literature to about 50 excited students in a summer school program.</p> <p>We taught the students about Nepali stories, poems, grammar and culture. It was amazing to see how eager the students were to learn and how much they improved in just two months. We also gave them tests to check how well they understood the lessons and to help them do better.</p> <p>This experience was not just about teaching; it also helped me learn about the local culture and community. The students' hard work and the kindness of the people made this volunteering experience very special and unforgettable.</p>
+    <!-- Vasudev Adhikari: the site's mascot and guide. Tap to chat. -->
+    <div class="grim" data-grim hidden>
+      <p class="grim__bubble" aria-hidden="true" data-grim-bubble></p>
+      <div class="grim__chat" id="grim-chat" role="dialog" aria-label="Chat with Vasudev Adhikari" data-grim-chat data-lenis-prevent hidden>
+        <div class="grim__chat-head">
+          <span class="grim__avatar" aria-hidden="true"><i></i><i></i></span>
+          <div class="grim__who">
+            <p class="grim__name">Vasudev Adhikari</p>
+            <p class="grim__status"><span class="live__dot" aria-hidden="true"></span>online, obviously</p>
+          </div>
+          <button class="grim__close" type="button" aria-label="Close chat" data-grim-close><svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-close" /></svg></button>
         </div>
+        <div class="grim__log" role="log" aria-live="polite" aria-label="Messages" data-grim-log></div>
+        <div class="grim__chips" role="group" aria-label="Ask Vasudev Adhikari" data-grim-chips></div>
+        <button class="grim__hide" type="button" data-grim-hide>Hide Vasudev Adhikari for this visit</button>
+      </div>
+      <button class="grim__btn" type="button" aria-label="Chat with Vasudev Adhikari, the site mascot" aria-expanded="false" aria-controls="grim-chat" data-grim-btn>
+        <svg class="grim__svg" viewBox="0 0 120 132" aria-hidden="true">
+          <defs>
+            <linearGradient id="grim-cloak" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b3250" /><stop offset="0.55" stop-color="#161a28" /><stop offset="1" stop-color="#0d1019" /></linearGradient>
+            <radialGradient id="grim-screen" cx="0.5" cy="0.4" r="0.7"><stop offset="0" stop-color="#dff9ff" /><stop offset="1" stop-color="#52badb" /></radialGradient>
+            <radialGradient id="grim-light" cx="0.5" cy="1" r="0.9"><stop offset="0" stop-color="#6fe3ff" stop-opacity="0.45" /><stop offset="1" stop-color="#6fe3ff" stop-opacity="0" /></radialGradient>
+            <filter id="grim-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.8" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
+          </defs>
+          <ellipse class="grim__shadow" cx="60" cy="127" rx="24" ry="4" />
+          <g class="grim__float">
+            <g class="grim__body">
+              <path class="grim__cloak" d="M66 4 C84 7 101 25 102 58 L102 104 Q96 115 88.5 106 Q81 96 74.5 106 Q67 116 60 106 Q53 96 45.5 106 Q39 116 31.5 106 Q24 96 18 104 L18 60 C18 31 38 6 66 4 Z" />
+              <path class="grim__rim" d="M66 4 C84 7 101 25 102 58" />
+              <ellipse class="grim__face" cx="60" cy="55" rx="28" ry="24" />
+              <ellipse class="grim__light" cx="60" cy="72" rx="26" ry="11" />
+              <g class="grim__look">
+                <g class="grim__eyes" filter="url(#grim-glow)"><ellipse class="grim__eye" cx="49" cy="54" rx="4.6" ry="6.4" /><ellipse class="grim__eye" cx="71" cy="54" rx="4.6" ry="6.4" /></g>
+                <g class="grim__happy" filter="url(#grim-glow)"><path d="M43.5 57 Q49 48.5 54.5 57" /><path d="M65.5 57 Q71 48.5 76.5 57" /></g>
+              </g>
+              <ellipse class="grim__blush" cx="41" cy="66" rx="4" ry="2.2" /><ellipse class="grim__blush" cx="79" cy="66" rx="4" ry="2.2" />
+              <g class="grim__phone">
+                <rect x="47" y="77" width="26" height="33" rx="5" class="grim__phone-body" />
+                <rect x="50" y="80" width="20" height="25" rx="2.5" class="grim__screen" />
+                <g class="grim__feed"><path d="M53 86h11M53 91h14M53 96h9M53 101h12" /></g>
+                <circle cx="67.5" cy="82.5" r="2.4" class="grim__ping" />
+              </g>
+              <ellipse class="grim__hand" cx="46" cy="96" rx="5.2" ry="4.4" /><ellipse class="grim__hand" cx="74" cy="96" rx="5.2" ry="4.4" />
+            </g>
+          </g>
+          <g class="grim__zzz"><text x="96" y="22">z</text><text x="104" y="12">z</text></g>
+        </svg>
+      </button>
     </div>
 
-    <div id="egils-lightbox" class="lightbox-modal">
-        <span class="lightbox-close" id="egils-lightbox-close">×</span>
-        <div class="lightbox-content ums-content">
-            <div class="ums-header">
-                <h2>EGILS (Enterprise Grounded Intelligent Learning System)</h2>
-                <div class="ums-status">
-                    <span class="status-badge">Confidential Project</span>
-                    <span class="completion-date">Complete by Sep 2026</span>
-                </div>
-            </div>
-            <div class="ums-overview">
-                <h3>What is EGILS?</h3>
-                <p>EGILS is a multi-role, enterprise-scale educational ecosystem designed to manage the full lifecycle of academic and training operations within an organization. It integrates mentors, academic managers, financial administrators, executives, and system orchestrators into a unified platform with structured and auditable workflows.</p>
-            </div>
-            <div class="ums-features">
-                <h3>Platform Highlights</h3>
-                <div class="goals-list">
-                    <div class="goal-item"><span>Course creation, approval, enrollment, and evaluation workflows.</span></div>
-                    <div class="goal-item"><span>Wallet-based financial processing and royalty management.</span></div>
-                    <div class="goal-item"><span>Controlled access, permissions, and transactional audit trails.</span></div>
-                    <div class="goal-item"><span>Scalable modular architecture for education delivery and content governance.</span></div>
-                </div>
-            </div>
-            <div class="ums-tech">
-                <h3>Tech Stack</h3>
-                <div class="tech-grid">
-                    <span class="tech-item"><i class="fab fa-react"></i> Frontend: React, JavaScript</span>
-                    <span class="tech-item"><i class="fas fa-bolt"></i> Backend: FastAPI</span>
-                    <span class="tech-item"><i class="fas fa-database"></i> Database: PostgreSQL</span>
-                    <span class="tech-item"><i class="fab fa-docker"></i> Docker, Langchain, Langraph, MCP-style GenAI</span>
-                </div>
-            </div>
-            <div class="ums-confidential">
-                <div class="confidential-notice">
-                    <div class="confidential-icon"><i class="fas fa-lock"></i></div>
-                    <div class="confidential-text">
-                        <h4>Confidential Project</h4>
-                        <p>Confidential Project that's why cannot share too much.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div id="manomyr-lightbox" class="lightbox-modal">
-        <span class="lightbox-close" id="manomyr-lightbox-close">×</span>
-        <div class="lightbox-content ums-content">
-            <div class="ums-header">
-                <h2>Manomyr : Depression Detection System</h2>
-                <div class="ums-status">
-                    <span class="status-badge">Completed</span>
-                    <span class="completion-date">Feb 2026</span>
-                </div>
-            </div>
-            <div class="ums-overview">
-                <h3>What is the Depression Detection System?</h3>
-                <p>The Depression Detection System is a multimodal AI framework designed to identify indicators of depression by analyzing text, speech, and facial expressions. It fuses features across modalities and creates a unified prediction pipeline for more accurate mental health assessment.</p>
-            </div>
-            <div class="ums-features">
-                <h3>Core Capabilities</h3>
-                <div class="goals-list">
-                    <div class="goal-item"><span>Natural Language Processing for linguistic pattern analysis.</span></div>
-                    <div class="goal-item"><span>Computer Vision for facial expression feature extraction.</span></div>
-                    <div class="goal-item"><span>LSTM-based deep learning for temporal and contextual understanding.</span></div>
-                    <div class="goal-item"><span>Multimodal fusion to deliver robust depression risk indicators.</span></div>
-                </div>
-            </div>
-            <div class="ums-tech">
-                <h3>Tech Stack</h3>
-                <div class="tech-grid">
-                    <span class="tech-item"><i class="fab fa-html5"></i> Frontend: HTML, CSS, JavaScript</span>
-                    <span class="tech-item"><i class="fas fa-bolt"></i> Backend: FastAPI</span>
-                    <span class="tech-item"><i class="fas fa-database"></i> Database: PostgreSQL</span>
-                    <span class="tech-item"><i class="fas fa-robot"></i> AI: BERT, RoBERTa, LSTM, CV, NLP, Polynomial Regression</span>
-                    <span class="tech-item"><i class="fas fa-cloud"></i> Hosted partly on Hugging Face Spaces</span>
-                </div>
-            </div>
-            <div class="ums-confidential">
-                <div class="confidential-notice">
-                    <div class="confidential-icon"><i class="fas fa-lock"></i></div>
-                    <div class="confidential-text">
-                        <h4>Confidential Agreement</h4>
-                        <p>Due to confidentiality agreements, this project cannot be shared publicly.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
+    <div class="toast" role="status" aria-live="polite" data-toast></div>
 
-    <!-- Java Course Lightbox -->
-    <div id="java-lightbox" class="lightbox-modal">
-        <span class="lightbox-close" id="java-lightbox-close">×</span>
-        <div class="lightbox-content java-content">
-            <div class="java-header">
-                <h2><i class="fab fa-java"></i> Basic to Advanced OOP with Java</h2>
-                <div class="java-status">
-                    <span class="status-badge">Complete Course</span>
-                    <span class="completion-date">Launched: Oct 2024</span>
-                </div>
-            </div>
-
-            <div class="java-overview">
-                <h3>What was this course?</h3>
-                <p>This is a complete Java programming course that takes students from knowing nothing about Java to becoming really good at it. I taught everything step by step, making sure students understand each topic before moving to the next one.</p>
-            </div>
-
-            <div class="java-level">
-                <h3>Course Level</h3>
-                <div class="level-info">
-                    <div class="level-card">
-                        <div class="level-text">
-                            <h4>Starting Level</h4>
-                            <p>Complete beginner - no prior programming knowledge needed!</p>
-                        </div>
-                    </div>
-                    <div class="level-card">
-                        <div class="level-text">
-                            <h4>Ending Level</h4>
-                            <p>Upper intermediate - ready for small projects!</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="java-chapters">
-                <h3>Course Chapters</h3>
-                <div class="chapters-grid">
-                    <div class="chapter-card">
-                        <div class="chapter-number">1</div>
-                        <div class="chapter-content">
-                            <h4>Basics of OOP with Java</h4>
-                            <p>Classes, Objects, Methods, and Constructors, etc.</p>
-                        </div>
-                    </div>
-                    <div class="chapter-card">
-                        <div class="chapter-number">2</div>
-                        <div class="chapter-content">
-                            <h4>Numerical Data Handling</h4>
-                            <p>Performing numerical operations in Java</p>
-                        </div>
-                    </div>
-                    <div class="chapter-card">
-                        <div class="chapter-number">3</div>
-                        <div class="chapter-content">
-                            <h4>Conditions and Loops</h4>
-                            <p>Conditions, Loops and Debugging</p>
-                        </div>
-                    </div>
-                    <div class="chapter-card">
-                        <div class="chapter-number">4</div>
-                        <div class="chapter-content">
-                            <h4>Arrays and Collections</h4>
-                            <p>Arrays, Lists, and Maps along with some interesting algorithms</p>
-                        </div>
-                    </div>
-                    <div class="chapter-card">
-                        <div class="chapter-number">5</div>
-                        <div class="chapter-content">
-                            <h4>Characters and Strings</h4>
-                            <p>Manipulating characters and strings into desired formats</p>
-                        </div>
-                    </div>
-                    <div class="chapter-card">
-                        <div class="chapter-number">6</div>
-                        <div class="chapter-content">
-                            <h4>Defining Own Classes</h4>
-                            <p>Creating custom objects</p>
-                        </div>
-                    </div>
-                    <div class="chapter-card">
-                        <div class="chapter-number">7</div>
-                        <div class="chapter-content">
-                            <h4>Advanced OOP</h4>
-                            <p>Inheritance, Polymorphism, Encapsulation and Abstraction</p>
-                        </div>
-                    </div>
-                    <div class="chapter-card">
-                        <div class="chapter-number">8</div>
-                        <div class="chapter-content">
-                            <h4>Exception Handling</h4>
-                            <p>---</p>
-                        </div>
-                    </div>
-                    <div class="chapter-card">
-                        <div class="chapter-number">9</div>
-                        <div class="chapter-content">
-                            <h4>File IO</h4>
-                            <p>Reading and writing files</p>
-                        </div>
-                    </div>
-                    <div class="chapter-card">
-                        <div class="chapter-number">10</div>
-                        <div class="chapter-content">
-                            <h4>GUI and Event Driven Programming</h4>
-                            <p>Creating graphical user interfaces and handling user interactions</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="java-features">
-                <h3>Course Features</h3>
-                <div class="features-list">
-                    <div class="feature-item">
-                        <span>Regular quizzes to test understanding and keep students engaged</span>
-                    </div>
-                    <div class="feature-item">
-                        <span>Hands-on assignments and spontaneous feedback for immediate improvement</span>
-                    </div>
-                    <div class="feature-item">
-                        <span>Step-by-step teaching from basic concepts to advanced topics</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="java-achievement">
-                <div class="achievement-notice">
-                    <div class="achievement-icon"></div>
-                    <div class="achievement-text">
-                        <h4>Course Success!</h4>
-                        <p>This was a core Java course that helped many students learn programming from scratch and reach upper intermediate levels! Students loved the interactive quizzes and practical assignments! They got core foundation for Java programming and OOP.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Earthquake Fundraiser Lightbox -->
-    <div id="earthquake-lightbox" class="lightbox-modal">
-        <span class="lightbox-close" id="earthquake-lightbox-close">×</span>
-        <div class="lightbox-content earthquake-content">
-            <div class="earthquake-header">
-                <h2>Fundraiser for Sagaing Earthquake Recovery</h2>
-                <div class="earthquake-status">
-                            <span class="completion-date">April 5, 2025</span>
-            <div class="earthquake-story">
-                <p>On May 28, 2025, a big earthquake hit Myanmar and hurt many people. Thinking about what I could do best, I decided to use my programming skills to raise money for the people who needed help.</p>
-            </div>
-
-            <div class="earthquake-mission">
-                <h3>My Mission</h3>
-                <div class="mission-card">
-                    <div class="mission-text">
-                        <h4>Help Through Teaching</h4>
-                        <p>I wanted to turn my programming knowledge into help for earthquake victims by teaching courses and donating the money</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="earthquake-courses">
-<h3>The Two Courses I Taught</h3>
-
-                <div class="course-section">
-                    <div class="course-header">
-                        <div class="course-icon"></div>
-                        <h4>C++ Basic to Intermediate Level</h4>
-                    </div>
-                    <div class="course-topics">
-                        <div class="topic-item">
-                            <span>Basic Input, Outputs, Datatypes and Variables</span>
-                        </div>
-                        <div class="topic-item">
-                            <span>Conditions and Loops</span>
-                        </div>
-                        <div class="topic-item">
-                            <span>Arrays and Strings</span>
-                        </div>
-                        <div class="topic-item">
-                            <span>Functions</span>
-                        </div>
-                        <div class="topic-item">
-                            <span>Pointers</span>
-                        </div>
-                        <div class="topic-item">
-                            <span>Basic OOP with C++</span>
-                        </div>
-                        <div class="topic-item">
-                            <span>Basic Data Structures with C++</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="course-section">
-                    <div class="course-header">
-                        <h4>Python for Data Science</h4>
-                    </div>
-                    <div class="course-topics">
-                        <div class="topic-item">
-                            <span>Basic Input, Outputs, Datatypes and Variables</span>
-                        </div>
-                        <div class="topic-item">
-                            <span>Conditions and Loops</span>
-                        </div>
-                        <div class="topic-item">
-                            <span>Collections (Lists, Tuples, Sets, Dictionaries)</span>
-                        </div>
-                        <div class="topic-item">
-                            <span>Exception Handling</span>
-                        </div>
-                        <div class="topic-item">
-                            <span>Libraries and Modules</span>
-                        </div>
-                        <div class="topic-item">
-                            <span>Unit Testing</span>
-                        </div>
-                        <div class="topic-item">
-                            <span>Basic to Advanced Object Oriented Programming with Python</span>
-                        </div>
-                        <div class="topic-item">
-                            <span>Numpy</span>
-                        </div>
-                        <div class="topic-item">
-                            <span>Pandas</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="earthquake-impact">
-                <h3>Results</h3>
-                <div class="impact-list">
-                    <div class="impact-item">
-                        <span>Teaching these courses made me very happy because I could help people</span>
-                    </div>
-                    <div class="impact-item">
-                        <span>Could raise money to support earthquake victims in their recovery</span>
-                    </div>
-                    <div class="impact-item">
-                        <span>Students learned valuable programming skills while helping others</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- External JS -->
-    <script src="script.js"></script>
-</body>
-
+    <!--/email_off-->
+    <script src="assets/vendor/gsap.min.js?v=202612292055" defer></script>
+    <script src="assets/vendor/ScrollTrigger.min.js?v=202612292055" defer></script>
+    <script src="assets/vendor/SplitText.min.js?v=202612292055" defer></script>
+    <script src="assets/vendor/lenis.min.js?v=202612292055" defer></script>
+    <script type="module" src="assets/js/main.js?v=202612292055"></script>
+      <script type="module" src="assets/js/custom.js"></script>
+      <script type="module" src="assets/js/selected-projects.js"></script>
+  </body>
 </html>
