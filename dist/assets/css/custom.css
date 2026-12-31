@@ -801,3 +801,89 @@
   .memory-frame:nth-child(even) { transform: none; transition: none; }
   .language-meter__fill { transform: scaleX(var(--level)); transition: none; }
 }
+
+.personal-details {
+  padding-block: clamp(52px, 7vw, 92px);
+  border-block: 1px solid var(--line-2);
+}
+
+.personal-details__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: clamp(28px, 4vw, 48px);
+}
+
+.personal-details__head .label {
+  margin: 0;
+  color: var(--ice);
+}
+
+.personal-details__head .h2 {
+  margin: 0;
+  font-size: clamp(1.7rem, 3vw, 2.7rem);
+}
+
+.personal-details__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0;
+  border-top: 1px solid var(--line-2);
+}
+
+.personal-details__item {
+  min-width: 0;
+  padding: 18px 18px 18px 0;
+  border-bottom: 1px solid var(--line-2);
+}
+
+.personal-details__item dt {
+  margin-bottom: 8px;
+  color: var(--ink-3);
+  font: 0.68rem var(--mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.personal-details__item dd {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(0.95rem, 1.3vw, 1.1rem);
+  line-height: 1.55;
+}
+
+.personal-details__item a {
+  text-decoration-color: rgba(255, 255, 255, 0.28);
+  text-underline-offset: 0.22em;
+}
+
+.personal-details__item a:hover {
+  color: var(--ice);
+  text-decoration-color: currentColor;
+}
+
+@media (max-width: 620px) {
+  .personal-details__head {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 24px;
+  }
+
+  .personal-details__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 16px;
+  }
+
+  .personal-details__item {
+    padding-block: 14px;
+    padding-right: 0;
+  }
+
+  .personal-details__item:first-child {
+    grid-column: 1 / -1;
+  }
+}
